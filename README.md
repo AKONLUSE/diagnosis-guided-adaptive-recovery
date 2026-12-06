@@ -11,10 +11,10 @@
 </p>
 
 <p align="center">
-  <a href="docs/media/path-obstruction.mp4">
-    <img src="docs/media/readme-path-obstruction.webp" width="880" alt="Encore and Encore with adaptive recovery handle the same notebook obstruction, shown from top and front views.">
+  <a href="docs/media/real-robot-highlights.mp4">
+    <img src="docs/media/real-robot-highlights.webp" width="880" alt="Figure 4. Five real-robot disturbances, with executions from Encore and Encore with adaptive recovery.">
   </a><br>
-  The notebook tips during the Encore run on the left and stays upright during the recovery run on the right.
+  Figure 4 compares Encore and Encore with adaptive recovery across five representative real-robot disturbances.
 </p>
 
 <p align="center">
