@@ -1,0 +1,157 @@
+[
+  {
+    "id": "experience_001",
+    "source_scene": "",
+    "source_feedback": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "read_fields": [
+      "scene legacy measured signature",
+      "language relation",
+      "executed action feedback",
+      "planner STOP proposal"
+    ],
+    "excluded": [
+      "GT",
+      "results.jsonl",
+      "benchmark_success",
+      "task IDs as retrieval keys",
+      "event identity",
+      "absolute coordinates"
+    ]
+  },
+  {
+    "id": "experience_002",
+    "source_scene": "",
+    "source_feedback": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "read_fields": [
+      "scene legacy measured signature",
+      "language relation",
+      "executed action feedback",
+      "planner STOP proposal"
+    ],
+    "excluded": [
+      "GT",
+      "results.jsonl",
+      "benchmark_success",
+      "task IDs as retrieval keys",
+      "event identity",
+      "absolute coordinates"
+    ]
+  },
+  {
+    "id": "experience_003",
+    "source_scene": "",
+    "source_feedback": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "read_fields": [
+      "scene legacy measured signature",
+      "language relation",
+      "executed action feedback",
+      "planner STOP proposal"
+    ],
+    "excluded": [
+      "GT",
+      "results.jsonl",
+      "benchmark_success",
+      "task IDs as retrieval keys",
+      "event identity",
+      "absolute coordinates"
+    ]
+  },
+  {
+    "id": "experience_004",
+    "source_scene": "",
+    "source_feedback": [
+      "",
+      "",
+      ""
+    ],
+    "read_fields": [
+      "scene legacy measured signature",
+      "language relation",
+      "executed action feedback",
+      "planner STOP proposal"
+    ],
+    "excluded": [
+      "GT",
+      "results.jsonl",
+      "benchmark_success",
+      "task IDs as retrieval keys",
+      "event identity",
+      "absolute coordinates"
+    ]
+  },
+  {
+    "id": "experience_005",
+    "source_scene": "",
+    "source_feedback": [
+      "",
+      ""
+    ],
+    "read_fields": [
+      "scene legacy measured signature",
+      "language relation",
+      "executed action feedback",
+      "planner STOP proposal"
+    ],
+    "excluded": [
+      "GT",
+      "results.jsonl",
+      "benchmark_success",
+      "task IDs as retrieval keys",
+      "event identity",
+      "absolute coordinates"
+    ]
+  },
+  {
+    "id": "experience_006",
+    "source_scene": "",
+    "source_feedback": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "read_fields": [
+      "scene legacy measured signature",
+      "language relation",
+      "executed action feedback",
+      "planner STOP proposal"
+    ],
+    "excluded": [
+      "GT",
+      "results.jsonl",
+      "benchmark_success",
+      "task IDs as retrieval keys",
+      "event identity",
+      "absolute coordinates"
+    ]
+  }
+]

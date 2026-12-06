@@ -1,0 +1,62 @@
+{
+  "schema": "pyrua-live-velocity-validation-v1",
+  "mode": "live-velocity-v1",
+  "profile_status": "EXPERIMENTAL",
+  "implementation_status": "COMPLETE",
+  "cpu_contract_status": "PASS",
+  "cpu_test_count": 102,
+  "physical_mechanism_status": "PASS",
+  "online_pyrua_execution_status": "COMPLETE_OFFICIAL_TASK_FAILURE",
+  "parameter_calibration_status": "NOT_COMPLETED",
+  "claims": {
+    "real_control_step_boundary": true,
+    "uses_only_past_gt_motion": true,
+    "uses_action_chunks": false,
+    "uses_rrt": false,
+    "uses_shadow_simulation": false,
+    "official_task_success_claimed": false
+  },
+  "physical_mechanism": {
+    "gpu": 1,
+    "evidence": "/disk/shepherd/experiments/pyrua_guardian_collision_port/trajectory_v1_20261025/run/live_velocity_physics_final_20261027_v1/LIVE_PHYSICS_CHECK.json",
+    "video": "/disk/shepherd/experiments/pyrua_guardian_collision_port/trajectory_v1_20261025/run/live_velocity_physics_final_20261027_v1/evidence/raw_dual.mp4",
+    "control_steps": 40,
+    "video_frames": 41,
+    "insertion_step": 5,
+    "affects_next_control_step": 6,
+    "first_contact_step": 10,
+    "first_contact_force_n": 282.2499949976108,
+    "vertical_velocity_compensation_observed": true,
+    "candidate_query_side_effect_free": true,
+    "finite_board": true,
+    "actual_contact": true
+  },
+  "online_pyrua": {
+    "case": {
+      "suite": "libero_object",
+      "task": 0,
+      "seed": 51
+    },
+    "evidence": "/disk/shepherd/experiments/pyrua_guardian_collision_port/trajectory_v1_20261025/run/live_velocity_online_object_t00_s51_20261027_v2/case/evidence",
+    "injection_summary": "/disk/shepherd/experiments/pyrua_guardian_collision_port/trajectory_v1_20261025/run/live_velocity_online_object_t00_s51_20261027_v2/case/evidence/live_injection_summary.json",
+    "official_result": "/disk/shepherd/experiments/pyrua_guardian_collision_port/trajectory_v1_20261025/run/live_velocity_online_object_t00_s51_20261027_v2/case/evidence/results.jsonl",
+    "video": "/disk/shepherd/experiments/pyrua_guardian_collision_port/trajectory_v1_20261025/run/live_velocity_online_object_t00_s51_20261027_v2/case/evidence/raw_dual.mp4",
+    "agent_returncode": 0,
+    "sim_steps": 1176,
+    "video_frames": 1177,
+    "video_status": "PASS",
+    "placement_count": 1,
+    "insertion_step": 20,
+    "affects_next_control_step": 21,
+    "first_contact_step": 54,
+    "actual_contact": true,
+    "official_task_success": false,
+    "baseline_continued_after_contact": true
+  },
+  "remaining_work": [
+    "Calibrate and freeze one board size and height range on a prespecified task/seed list.",
+    "Run the three fixed geometry profiles without changing size within an episode.",
+    "Measure placement coverage, actual-contact rate, rejection reasons, and runtime overhead at the planned scale.",
+    "Validate online active collision recovery separately; this delivery proves live injection, not a complete online Guardian recovery port."
+  ]
+}

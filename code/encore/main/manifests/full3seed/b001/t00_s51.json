@@ -1,0 +1,102 @@
+[
+  {
+    "id": "clean__goal_open_middle_drawer__s51",
+    "cell": "goal_open_middle_drawer",
+    "kind": "clean",
+    "seed": 51,
+    "bddl": "libero_goal/open_the_middle_drawer_of_the_cabinet.bddl",
+    "language": "open the middle drawer of the cabinet",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "target_xy_offset__goal_open_middle_drawer__s51",
+    "cell": "goal_open_middle_drawer",
+    "kind": "target_xy_offset",
+    "seed": 51,
+    "bddl": "libero_goal/open_the_middle_drawer_of_the_cabinet.bddl",
+    "language": "open the middle drawer of the cabinet",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "target_slow_drift__goal_open_middle_drawer__s51",
+    "cell": "goal_open_middle_drawer",
+    "kind": "target_slow_drift",
+    "seed": 51,
+    "bddl": "libero_goal/open_the_middle_drawer_of_the_cabinet.bddl",
+    "language": "open the middle drawer of the cabinet",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "grasp_slip__goal_open_middle_drawer__s51",
+    "cell": "goal_open_middle_drawer",
+    "kind": "grasp_slip",
+    "seed": 51,
+    "bddl": "libero_goal/open_the_middle_drawer_of_the_cabinet.bddl",
+    "language": "open the middle drawer of the cabinet",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "retrieve__goal_open_middle_drawer__s51",
+    "cell": "goal_open_middle_drawer",
+    "kind": "retrieve",
+    "seed": 51,
+    "bddl": "libero_goal/open_the_middle_drawer_of_the_cabinet.bddl",
+    "language": "open the middle drawer of the cabinet",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "arm_retract__goal_open_middle_drawer__s51",
+    "cell": "goal_open_middle_drawer",
+    "kind": "arm_retract",
+    "seed": 51,
+    "bddl": "libero_goal/open_the_middle_drawer_of_the_cabinet.bddl",
+    "language": "open the middle drawer of the cabinet",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "object_bump__goal_open_middle_drawer__s51",
+    "cell": "goal_open_middle_drawer",
+    "kind": "object_bump",
+    "seed": 51,
+    "bddl": "libero_goal/open_the_middle_drawer_of_the_cabinet.bddl",
+    "language": "open the middle drawer of the cabinet",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "target_tipover__goal_open_middle_drawer__s51",
+    "cell": "goal_open_middle_drawer",
+    "kind": "target_tipover",
+    "seed": 51,
+    "bddl": "libero_goal/open_the_middle_drawer_of_the_cabinet.bddl",
+    "language": "open the middle drawer of the cabinet",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "receptacle_relocate_06__goal_open_middle_drawer__s51",
+    "cell": "goal_open_middle_drawer",
+    "kind": "receptacle_relocate_06",
+    "seed": 51,
+    "bddl": "libero_goal/open_the_middle_drawer_of_the_cabinet.bddl",
+    "language": "open the middle drawer of the cabinet",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "receptacle_relocate_12__goal_open_middle_drawer__s51",
+    "cell": "goal_open_middle_drawer",
+    "kind": "receptacle_relocate_12",
+    "seed": 51,
+    "bddl": "libero_goal/open_the_middle_drawer_of_the_cabinet.bddl",
+    "language": "open the middle drawer of the cabinet",
+    "target": "",
+    "receiver": ""
+  }
+]

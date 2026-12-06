@@ -1,0 +1,99 @@
+[
+  {
+    "id": "target_xy_offset__obj_alphabet_soup__s51",
+    "cell": "obj_alphabet_soup",
+    "kind": "target_xy_offset",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+    "language": "pick up the alphabet soup and place it in the basket",
+    "target": "alphabet_soup_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "target_slow_drift__obj_alphabet_soup__s51",
+    "cell": "obj_alphabet_soup",
+    "kind": "target_slow_drift",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+    "language": "pick up the alphabet soup and place it in the basket",
+    "target": "alphabet_soup_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "grasp_slip__obj_alphabet_soup__s51",
+    "cell": "obj_alphabet_soup",
+    "kind": "grasp_slip",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+    "language": "pick up the alphabet soup and place it in the basket",
+    "target": "alphabet_soup_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "retrieve__obj_alphabet_soup__s51",
+    "cell": "obj_alphabet_soup",
+    "kind": "retrieve",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+    "language": "pick up the alphabet soup and place it in the basket",
+    "target": "alphabet_soup_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "arm_retract__obj_alphabet_soup__s51",
+    "cell": "obj_alphabet_soup",
+    "kind": "arm_retract",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+    "language": "pick up the alphabet soup and place it in the basket",
+    "target": "alphabet_soup_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "object_bump__obj_alphabet_soup__s51",
+    "cell": "obj_alphabet_soup",
+    "kind": "object_bump",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+    "language": "pick up the alphabet soup and place it in the basket",
+    "target": "alphabet_soup_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "target_tipover__obj_alphabet_soup__s51",
+    "cell": "obj_alphabet_soup",
+    "kind": "target_tipover",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+    "language": "pick up the alphabet soup and place it in the basket",
+    "target": "alphabet_soup_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "receptacle_relocate_12__obj_alphabet_soup__s51",
+    "cell": "obj_alphabet_soup",
+    "kind": "receptacle_relocate_12",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+    "language": "pick up the alphabet soup and place it in the basket",
+    "target": "alphabet_soup_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "object_pose_change__obj_alphabet_soup__s51",
+    "cell": "obj_alphabet_soup",
+    "kind": "object_pose_change",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+    "language": "pick up the alphabet soup and place it in the basket",
+    "target": "alphabet_soup_1",
+    "receiver": "basket_1",
+    "pose": {
+      "suite": "libero_object",
+      "task_id": 0,
+      "asset": "alphabet_soup",
+      "mode": "can_lie",
+      "moved_token": "alphabet_soup_1"
+    }
+  }
+]

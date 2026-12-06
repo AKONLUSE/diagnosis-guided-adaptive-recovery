@@ -1,0 +1,119 @@
+[
+  {
+    "id": "clean__obj_tomato_sauce__s51",
+    "cell": "obj_tomato_sauce",
+    "kind": "clean",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+    "language": "pick up the tomato sauce and place it in the basket",
+    "target": "tomato_sauce_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "target_xy_offset__obj_tomato_sauce__s51",
+    "cell": "obj_tomato_sauce",
+    "kind": "target_xy_offset",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+    "language": "pick up the tomato sauce and place it in the basket",
+    "target": "tomato_sauce_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "target_slow_drift__obj_tomato_sauce__s51",
+    "cell": "obj_tomato_sauce",
+    "kind": "target_slow_drift",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+    "language": "pick up the tomato sauce and place it in the basket",
+    "target": "tomato_sauce_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "grasp_slip__obj_tomato_sauce__s51",
+    "cell": "obj_tomato_sauce",
+    "kind": "grasp_slip",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+    "language": "pick up the tomato sauce and place it in the basket",
+    "target": "tomato_sauce_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "retrieve__obj_tomato_sauce__s51",
+    "cell": "obj_tomato_sauce",
+    "kind": "retrieve",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+    "language": "pick up the tomato sauce and place it in the basket",
+    "target": "tomato_sauce_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "arm_retract__obj_tomato_sauce__s51",
+    "cell": "obj_tomato_sauce",
+    "kind": "arm_retract",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+    "language": "pick up the tomato sauce and place it in the basket",
+    "target": "tomato_sauce_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "object_bump__obj_tomato_sauce__s51",
+    "cell": "obj_tomato_sauce",
+    "kind": "object_bump",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+    "language": "pick up the tomato sauce and place it in the basket",
+    "target": "tomato_sauce_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "target_tipover__obj_tomato_sauce__s51",
+    "cell": "obj_tomato_sauce",
+    "kind": "target_tipover",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+    "language": "pick up the tomato sauce and place it in the basket",
+    "target": "tomato_sauce_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "receptacle_relocate_06__obj_tomato_sauce__s51",
+    "cell": "obj_tomato_sauce",
+    "kind": "receptacle_relocate_06",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+    "language": "pick up the tomato sauce and place it in the basket",
+    "target": "tomato_sauce_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "receptacle_relocate_12__obj_tomato_sauce__s51",
+    "cell": "obj_tomato_sauce",
+    "kind": "receptacle_relocate_12",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+    "language": "pick up the tomato sauce and place it in the basket",
+    "target": "tomato_sauce_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "object_pose_change__obj_tomato_sauce__s51",
+    "cell": "obj_tomato_sauce",
+    "kind": "object_pose_change",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+    "language": "pick up the tomato sauce and place it in the basket",
+    "target": "tomato_sauce_1",
+    "receiver": "basket_1",
+    "pose": {
+      "suite": "libero_object",
+      "task_id": 5,
+      "asset": "tomato_sauce",
+      "mode": "can_lie",
+      "moved_token": "tomato_sauce_1"
+    }
+  }
+]

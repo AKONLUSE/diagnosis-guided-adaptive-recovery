@@ -1,0 +1,99 @@
+[
+  {
+    "id": "target_xy_offset__obj_chocolate_pudding__s52",
+    "cell": "obj_chocolate_pudding",
+    "kind": "target_xy_offset",
+    "seed": 52,
+    "bddl": "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl",
+    "language": "pick up the chocolate pudding and place it in the basket",
+    "target": "chocolate_pudding_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "target_slow_drift__obj_chocolate_pudding__s52",
+    "cell": "obj_chocolate_pudding",
+    "kind": "target_slow_drift",
+    "seed": 52,
+    "bddl": "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl",
+    "language": "pick up the chocolate pudding and place it in the basket",
+    "target": "chocolate_pudding_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "grasp_slip__obj_chocolate_pudding__s52",
+    "cell": "obj_chocolate_pudding",
+    "kind": "grasp_slip",
+    "seed": 52,
+    "bddl": "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl",
+    "language": "pick up the chocolate pudding and place it in the basket",
+    "target": "chocolate_pudding_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "retrieve__obj_chocolate_pudding__s52",
+    "cell": "obj_chocolate_pudding",
+    "kind": "retrieve",
+    "seed": 52,
+    "bddl": "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl",
+    "language": "pick up the chocolate pudding and place it in the basket",
+    "target": "chocolate_pudding_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "arm_retract__obj_chocolate_pudding__s52",
+    "cell": "obj_chocolate_pudding",
+    "kind": "arm_retract",
+    "seed": 52,
+    "bddl": "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl",
+    "language": "pick up the chocolate pudding and place it in the basket",
+    "target": "chocolate_pudding_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "object_bump__obj_chocolate_pudding__s52",
+    "cell": "obj_chocolate_pudding",
+    "kind": "object_bump",
+    "seed": 52,
+    "bddl": "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl",
+    "language": "pick up the chocolate pudding and place it in the basket",
+    "target": "chocolate_pudding_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "target_tipover__obj_chocolate_pudding__s52",
+    "cell": "obj_chocolate_pudding",
+    "kind": "target_tipover",
+    "seed": 52,
+    "bddl": "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl",
+    "language": "pick up the chocolate pudding and place it in the basket",
+    "target": "chocolate_pudding_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "receptacle_relocate_12__obj_chocolate_pudding__s52",
+    "cell": "obj_chocolate_pudding",
+    "kind": "receptacle_relocate_12",
+    "seed": 52,
+    "bddl": "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl",
+    "language": "pick up the chocolate pudding and place it in the basket",
+    "target": "chocolate_pudding_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "object_pose_change__obj_chocolate_pudding__s52",
+    "cell": "obj_chocolate_pudding",
+    "kind": "object_pose_change",
+    "seed": 52,
+    "bddl": "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl",
+    "language": "pick up the chocolate pudding and place it in the basket",
+    "target": "chocolate_pudding_1",
+    "receiver": "basket_1",
+    "pose": {
+      "suite": "libero_object",
+      "task_id": 8,
+      "asset": "chocolate_pudding",
+      "mode": "flatbox_side",
+      "moved_token": "chocolate_pudding_1"
+    }
+  }
+]

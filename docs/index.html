@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Online diagnosis and adaptive recovery for robot-use agents, with real-robot videos and research code.">
+  <meta name="theme-color" content="#f4f2e9">
+  <title>Diagnosis-Guided Adaptive Recovery for Robot-Use Agents</title>
+  <link rel="icon" type="image/webp" href="media/robot-bypass.webp">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="demos.js"></script>
+  <script defer src="project.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="#main"><span class="brand-mark" aria-hidden="true"></span>Diagnosis-Guided Adaptive Recovery</a>
+      <div class="nav-links">
+        <a href="#demos">Demos</a>
+        <a href="#method">Method</a>
+        <a href="paper.pdf">Paper</a>
+        <a href="#code" data-repo-link>Code</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="project-title">
+      <div class="hero-copy">
+        <h1 id="project-title">Diagnosis-Guided<br class="wide-break"> Adaptive Recovery <em>for Robot-Use Agents</em></h1>
+        <p>When a disturbance interrupts a manipulation program, online diagnosis gathers physical evidence on demand. That evidence guides the choice of program reuse, recovery skills, or multimodal large language model–assisted replanning.</p>
+        <div class="actions">
+          <a class="button primary" href="#demos"><span class="play-mark" aria-hidden="true"></span>Watch the demos</a>
+          <a class="button secondary" href="paper.pdf">Read the paper <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <a class="hero-media" href="#path-obstruction" aria-label="View the path obstruction demo">
+        <img src="media/robot-bypass.webp" width="508" height="512" alt="A real robot holding a soda can next to a basket and an upright blue-and-white notebook, from two camera views" fetchpriority="high">
+        <span class="hero-caption">
+          <span><span class="environment">Real robot</span><strong>Path obstruction</strong></span>
+          <span class="figure-arrow" aria-hidden="true">↗</span>
+        </span>
+      </a>
+    </section>
+
+    <section id="demos" class="demo-section" aria-labelledby="demo-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="demo-title">Real-robot demonstrations</h2>
+          <p>Encore and Encore with adaptive recovery, shown side by side with speed and event labels.</p>
+        </div>
+        <div class="gallery">
+          <div class="demo-main" id="demo-player">
+            <video id="demo-video" controls playsinline preload="metadata" poster="media/real-robot-highlights.webp" src="media/real-robot-highlights.mp4" aria-label="Eight real-robot comparisons">
+              <a href="media/real-robot-highlights.mp4">Open the eight real-robot comparisons</a>
+            </video>
+            <div class="demo-description" aria-live="polite">
+              <div class="demo-title-line">
+                <h3 id="active-title">Eight real-robot comparisons</h3>
+                <a id="video-file" href="media/real-robot-highlights.mp4" download>Download video <span aria-hidden="true">↓</span></a>
+              </div>
+              <p id="active-caption">Eight side-by-side real-robot comparisons at 4× speed.</p>
+              <dl id="active-outcomes" class="demo-outcomes" hidden>
+                <div><dt>Encore</dt><dd id="outcome-original"></dd></div>
+                <div><dt>Encore with adaptive recovery</dt><dd id="outcome-adaptive"></dd></div>
+              </dl>
+              <p id="active-source" class="demo-source">The two recordings play at the same rate within each comparison.</p>
+            </div>
+          </div>
+          <aside class="demo-picker" aria-label="Choose a demonstration">
+            <div id="demo-list" class="demo-list"></div>
+            <noscript><p>The full comparison video is available in the player. Enable JavaScript to browse individual examples.</p></noscript>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap method" id="method" aria-labelledby="method-title">
+      <div class="section-heading">
+        <h2 id="method-title">From evidence to recovery</h2>
+        <p>The method acquires evidence as needed to admit recovery candidates, guide execution, and verify outcomes.</p>
+      </div>
+      <figure class="method-figure">
+        <a href="media/figure-1.webp" aria-label="Open Figure 1 at full size">
+          <img src="media/figure-1.webp" width="3064" height="1472" loading="lazy" decoding="async" alt="Online diagnosis and three recovery options surround a robot manipulation scene with four disturbance examples.">
+        </a>
+        <figcaption><strong>Figure 1.</strong> Overview of diagnosis-guided adaptive recovery, from online diagnosis (left) to recovery selection and outcome verification (right). The center illustrates disturbances during manipulation. Bars compare task success rates with and without our method under LIBERO-Disturb perturbations (Table I).</figcaption>
+      </figure>
+      <div class="method-grid">
+        <article class="method-panel">
+          <h3>Online diagnosis</h3>
+          <dl>
+            <dt>Proprioceptive monitoring</dt>
+            <dd>Checks robot state and the effects of issued commands.</dd>
+            <dt>Relational verification</dt>
+            <dd>Tests whether task-relevant spatial and contact relationships still hold.</dd>
+            <dt>Scene regrounding</dt>
+            <dd>Updates the physical scene when the available evidence leaves task-relevant state unresolved.</dd>
+          </dl>
+        </article>
+        <article class="method-panel">
+          <h3>Adaptive recovery</h3>
+          <dl>
+            <dt>Original program reuse</dt>
+            <dd>Retargets applicable program actions to the updated scene.</dd>
+            <dt>Recovery skill invocation</dt>
+            <dd>Calls task-appropriate skills such as regrasping and verifies their effects.</dd>
+            <dt>Multimodal large language model–assisted replanning</dt>
+            <dd>Revises the interrupted motion or remaining task when local corrections are insufficient.</dd>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap code" id="code" aria-labelledby="code-title">
+      <div>
+        <h2 id="code-title">Research code</h2>
+        <p>Explore the Encore and PyRUA integrations, the LIBERO-Disturb benchmark, and the offline diagnosis example.</p>
+      </div>
+      <a class="button secondary" href="source.html">Browse the code <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>Diagnosis-Guided Adaptive Recovery for Robot-Use Agents</span>
+      <a href="#main">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

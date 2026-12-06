@@ -1,0 +1,99 @@
+[
+  {
+    "id": "target_xy_offset__spa_bowl_between__s51",
+    "cell": "spa_bowl_between",
+    "kind": "target_xy_offset",
+    "seed": 51,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "target_slow_drift__spa_bowl_between__s51",
+    "cell": "spa_bowl_between",
+    "kind": "target_slow_drift",
+    "seed": 51,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "grasp_slip__spa_bowl_between__s51",
+    "cell": "spa_bowl_between",
+    "kind": "grasp_slip",
+    "seed": 51,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "retrieve__spa_bowl_between__s51",
+    "cell": "spa_bowl_between",
+    "kind": "retrieve",
+    "seed": 51,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "arm_retract__spa_bowl_between__s51",
+    "cell": "spa_bowl_between",
+    "kind": "arm_retract",
+    "seed": 51,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "object_bump__spa_bowl_between__s51",
+    "cell": "spa_bowl_between",
+    "kind": "object_bump",
+    "seed": 51,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "target_tipover__spa_bowl_between__s51",
+    "cell": "spa_bowl_between",
+    "kind": "target_tipover",
+    "seed": 51,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "receptacle_relocate_12__spa_bowl_between__s51",
+    "cell": "spa_bowl_between",
+    "kind": "receptacle_relocate_12",
+    "seed": 51,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "object_pose_change__spa_bowl_between__s51",
+    "cell": "spa_bowl_between",
+    "kind": "object_pose_change",
+    "seed": 51,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1",
+    "pose": {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "asset": "akita_black_bowl",
+      "mode": "bowl_invert",
+      "moved_token": "akita_black_bowl_1"
+    }
+  }
+]

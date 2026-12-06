@@ -1,0 +1,1116 @@
+{
+  "schema": "encore-native-libero-cameras-v1",
+  "source": "camera model after local LiberoRobot scene reset, debug seed 51",
+  "tasks": [
+    {
+      "cell": "goal_bowl_on_plate",
+      "suite": "libero_goal",
+      "bddl_file": "put_the_bowl_on_the_plate.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "goal_open_middle_drawer",
+      "suite": "libero_goal",
+      "bddl_file": "open_the_middle_drawer_of_the_cabinet.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "goal_open_top_drawer_put_bowl",
+      "suite": "libero_goal",
+      "bddl_file": "open_the_top_drawer_and_put_the_bowl_inside.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "goal_push_plate_front_stove",
+      "suite": "libero_goal",
+      "bddl_file": "push_the_plate_to_the_front_of_the_stove.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "goal_put_bowl_on_stove",
+      "suite": "libero_goal",
+      "bddl_file": "put_the_bowl_on_the_stove.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "goal_put_bowl_top_cabinet",
+      "suite": "libero_goal",
+      "bddl_file": "put_the_bowl_on_top_of_the_cabinet.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "goal_put_cream_cheese_in_bowl",
+      "suite": "libero_goal",
+      "bddl_file": "put_the_cream_cheese_in_the_bowl.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "goal_put_wine_on_rack",
+      "suite": "libero_goal",
+      "bddl_file": "put_the_wine_bottle_on_the_rack.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "goal_put_wine_top_cabinet",
+      "suite": "libero_goal",
+      "bddl_file": "put_the_wine_bottle_on_top_of_the_cabinet.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "goal_turn_on_stove",
+      "suite": "libero_goal",
+      "bddl_file": "turn_on_the_stove.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "obj_alphabet_soup",
+      "suite": "libero_object",
+      "bddl_file": "pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            0.65
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "obj_bbq_sauce",
+      "suite": "libero_object",
+      "bddl_file": "pick_up_the_bbq_sauce_and_place_it_in_the_basket.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            0.65
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "obj_butter",
+      "suite": "libero_object",
+      "bddl_file": "pick_up_the_butter_and_place_it_in_the_basket.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            0.65
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "obj_chocolate_pudding",
+      "suite": "libero_object",
+      "bddl_file": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            0.65
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "obj_cream_cheese",
+      "suite": "libero_object",
+      "bddl_file": "pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            0.65
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "obj_ketchup",
+      "suite": "libero_object",
+      "bddl_file": "pick_up_the_ketchup_and_place_it_in_the_basket.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            0.65
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "obj_milk",
+      "suite": "libero_object",
+      "bddl_file": "pick_up_the_milk_and_place_it_in_the_basket.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            0.65
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "obj_orange_juice",
+      "suite": "libero_object",
+      "bddl_file": "pick_up_the_orange_juice_and_place_it_in_the_basket.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            0.65
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "obj_salad_dressing",
+      "suite": "libero_object",
+      "bddl_file": "pick_up_the_salad_dressing_and_place_it_in_the_basket.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            0.65
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "obj_tomato_sauce",
+      "suite": "libero_object",
+      "bddl_file": "pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            0.65
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "spa_bowl_between",
+      "suite": "libero_spatial",
+      "bddl_file": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "spa_bowl_cookie_box",
+      "suite": "libero_spatial",
+      "bddl_file": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "spa_bowl_next_to_plate",
+      "suite": "libero_spatial",
+      "bddl_file": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "spa_bowl_next_to_ramekin",
+      "suite": "libero_spatial",
+      "bddl_file": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "spa_bowl_on_cookie_box",
+      "suite": "libero_spatial",
+      "bddl_file": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "spa_bowl_on_ramekin",
+      "suite": "libero_spatial",
+      "bddl_file": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "spa_bowl_on_stove",
+      "suite": "libero_spatial",
+      "bddl_file": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "spa_bowl_on_wooden_cabinet",
+      "suite": "libero_spatial",
+      "bddl_file": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "spa_bowl_table_center",
+      "suite": "libero_spatial",
+      "bddl_file": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    },
+    {
+      "cell": "spa_bowl_top_drawer_cabinet",
+      "suite": "libero_spatial",
+      "bddl_file": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+      "cameras": {
+        "front_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            1.0,
+            0.0,
+            1.48
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.5608418947374367,
+            0.4306464548876746,
+            0.4306464548876746,
+            0.5608418947374367
+          ],
+          "fovy_degrees": 45.0
+        },
+        "side_view": {
+          "parent_body": "world",
+          "mujoco_local_position": [
+            -0.05651774593317116,
+            1.2761224129427358,
+            1.4879572214102434
+          ],
+          "mujoco_local_quaternion_wxyz": [
+            0.009905065491771751,
+            0.006877963156909582,
+            0.5912228352893879,
+            0.806418094001364
+          ],
+          "fovy_degrees": 45.0
+        }
+      }
+    }
+  ]
+}

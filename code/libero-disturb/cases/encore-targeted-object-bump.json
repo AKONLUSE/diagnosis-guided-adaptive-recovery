@@ -1,0 +1,1811 @@
+{
+  "protocol": "encore_target_contact_bump_v1_20261109",
+  "seeds": [
+    51,
+    52,
+    53
+  ],
+  "scheduled": 90,
+  "cases": [
+    {
+      "id": "object_bump__goal_open_middle_drawer__s51",
+      "cell": "goal_open_middle_drawer",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_goal/open_the_middle_drawer_of_the_cabinet.bddl",
+      "language": "open the middle drawer of the cabinet",
+      "target": "",
+      "receiver": "",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "b86c5388ca780b6ac056ab1821238abd4bcf2a074fd5c758a9ab392bf8c97fcf",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_open_top_drawer_put_bowl__s51",
+      "cell": "goal_open_top_drawer_put_bowl",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl",
+      "language": "open the top drawer and put the bowl inside",
+      "target": "akita_black_bowl_1",
+      "receiver": "wooden_cabinet_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "57f151fd8fbff3074863491723fb45fc6554128b34b730007f93f7012f3e7e47",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_push_plate_front_stove__s51",
+      "cell": "goal_push_plate_front_stove",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_goal/push_the_plate_to_the_front_of_the_stove.bddl",
+      "language": "push the plate to the front of the stove",
+      "target": "plate_1",
+      "receiver": "main_table",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "7b62475f89206a5d05204ec886f9eb574b8055d267d372d772a374b2eb00e12b",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_bowl_on_plate__s51",
+      "cell": "goal_put_bowl_on_plate",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_goal/put_the_bowl_on_the_plate.bddl",
+      "language": "put the bowl on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "66cde64f16838cf47029ed944df2e946e89d208eb294cddd393ab7bdfc0f27c2",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_bowl_on_stove__s51",
+      "cell": "goal_put_bowl_on_stove",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_goal/put_the_bowl_on_the_stove.bddl",
+      "language": "put the bowl on the stove",
+      "target": "akita_black_bowl_1",
+      "receiver": "flat_stove_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "2232d6aca5bb89d8645e501a6d9db06d8c9e565e8017cf04247f5ceb48fc08ab",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_bowl_top_cabinet__s51",
+      "cell": "goal_put_bowl_top_cabinet",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_goal/put_the_bowl_on_top_of_the_cabinet.bddl",
+      "language": "put the bowl on top of the cabinet",
+      "target": "akita_black_bowl_1",
+      "receiver": "wooden_cabinet_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "864b9b663a9229d74d2744489626688d77e6435c24659510ffc9b03c1795dbd3",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_cream_cheese_in_bowl__s51",
+      "cell": "goal_put_cream_cheese_in_bowl",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_goal/put_the_cream_cheese_in_the_bowl.bddl",
+      "language": "put the cream cheese in the bowl",
+      "target": "cream_cheese_1",
+      "receiver": "akita_black_bowl_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "31e532eb4a47ffc92b91d8756a52e4517cadcf2c62b565cc68845e09e0a69143",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_wine_on_rack__s51",
+      "cell": "goal_put_wine_on_rack",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_goal/put_the_wine_bottle_on_the_rack.bddl",
+      "language": "put the wine bottle on the rack",
+      "target": "wine_bottle_1",
+      "receiver": "wine_rack_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "797a15de58f358fcf50c7ca1d9b453d25e73c298686ca119d1702d353522b77a",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_wine_top_cabinet__s51",
+      "cell": "goal_put_wine_top_cabinet",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet.bddl",
+      "language": "put the wine bottle on top of the cabinet",
+      "target": "wine_bottle_1",
+      "receiver": "wooden_cabinet_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "649081f781660d5460e2a02ce3e2e840a93813e47bcb6ec26b1840bc9773f0eb",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_turn_on_stove__s51",
+      "cell": "goal_turn_on_stove",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_goal/turn_on_the_stove.bddl",
+      "language": "turn on the stove",
+      "target": "",
+      "receiver": "",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "607e265d417e6b30726289998d0ece7356b9db46229076694e68c7d3444dfef9",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_alphabet_soup__s51",
+      "cell": "obj_alphabet_soup",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+      "language": "pick up the alphabet soup and place it in the basket",
+      "target": "alphabet_soup_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "f7bcdf26a3b043f531b0e1c8cd417fdf0f2ad25234360910efde8e1af4f1f4f3",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_bbq_sauce__s51",
+      "cell": "obj_bbq_sauce",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket.bddl",
+      "language": "pick up the bbq sauce and place it in the basket",
+      "target": "bbq_sauce_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "00dc2c410fad53f8037911219e6893979327a681e16e522d3523e20484d23eef",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_butter__s51",
+      "cell": "obj_butter",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_object/pick_up_the_butter_and_place_it_in_the_basket.bddl",
+      "language": "pick up the butter and place it in the basket",
+      "target": "butter_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "af7fa2072cbafa2d7823a5fd9ab952ab025802e637a0186bb00a6e23d631f607",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_chocolate_pudding__s51",
+      "cell": "obj_chocolate_pudding",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl",
+      "language": "pick up the chocolate pudding and place it in the basket",
+      "target": "chocolate_pudding_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "be092f123dd202d6d2fd08b12661231edda6336e173a413ebbc64402cf0abacd",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_cream_cheese__s51",
+      "cell": "obj_cream_cheese",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+      "language": "pick up the cream cheese and place it in the basket",
+      "target": "cream_cheese_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "e00a068f4da555be8ca2d7ad65d019917ff6f0b5c1376152c4c3549401da65ce",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_ketchup__s51",
+      "cell": "obj_ketchup",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_object/pick_up_the_ketchup_and_place_it_in_the_basket.bddl",
+      "language": "pick up the ketchup and place it in the basket",
+      "target": "ketchup_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "22a47458b8a8463011e7fcd9848736c3be7ee0249702c8682659f2558c6c51ad",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_milk__s51",
+      "cell": "obj_milk",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl",
+      "language": "pick up the milk and place it in the basket",
+      "target": "milk_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "6c0acd4845dbe65432cf48a9cc780afebd74e5717e2ffd66cf2eedb9ad36b6ab",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_orange_juice__s51",
+      "cell": "obj_orange_juice",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket.bddl",
+      "language": "pick up the orange juice and place it in the basket",
+      "target": "orange_juice_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "9530c80ced025f9dc5c17b9f250ae654129a819df26602818e1b6a5f3565ec7a",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_salad_dressing__s51",
+      "cell": "obj_salad_dressing",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket.bddl",
+      "language": "pick up the salad dressing and place it in the basket",
+      "target": "salad_dressing_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "bd26026db4f40fe200c9cfe4f8dc29066edc1b5c54e148b0bf2c86a7f6575b7f",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_tomato_sauce__s51",
+      "cell": "obj_tomato_sauce",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+      "language": "pick up the tomato sauce and place it in the basket",
+      "target": "tomato_sauce_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "b9ef71619759bf8d020e474c686596b1c83db35e7a6741bf05e79edfa0a7342f",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_between__s51",
+      "cell": "spa_bowl_between",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "9120090a7b0d554255c5d7b658f08dd65d19c060c388803ace02fa4677f3f1e0",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_cookie_box__s51",
+      "cell": "spa_bowl_cookie_box",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl next to the cookie box and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "b8e853bb5556ea979ea80e3cd83f91a915216933e18fe46c860ede9502159854",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_next_to_plate__s51",
+      "cell": "spa_bowl_next_to_plate",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl next to the plate and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "03b397927ff963d0ce7b6805ac23a34ad357ab0863ee1226825cb954d31b9bae",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_next_to_ramekin__s51",
+      "cell": "spa_bowl_next_to_ramekin",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl next to the ramekin and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "2aa955a8a681479a8b933fa7ddf0ce81eb77deb0dbc37ef1123a94a822fade89",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_on_cookie_box__s51",
+      "cell": "spa_bowl_on_cookie_box",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl on the cookie box and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "94576ebfad5b01963865674a8cf44a39517985a596f3a86b179a131eef182812",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_on_ramekin__s51",
+      "cell": "spa_bowl_on_ramekin",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl on the ramekin and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "b27a223db58ded1a245ddd3b734ce249eacde966cdd8d06842a0d6cc9a3fefea",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_on_stove__s51",
+      "cell": "spa_bowl_on_stove",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl on the stove and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "af80564aba33ccafdd26204be6845767aca91b46c758a1bb6db36c18351d7532",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_on_wooden_cabinet__s51",
+      "cell": "spa_bowl_on_wooden_cabinet",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "40f7019e85ea4ddce41b0cc9bc43df2992d4da43c5804831316402c24171e9ee",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_table_center__s51",
+      "cell": "spa_bowl_table_center",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl from table center and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "5f5b96c8c39bdfcdbf70cb50e5183fb12493615f0fb8946bd6e54e3721df5376",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_top_drawer_cabinet__s51",
+      "cell": "spa_bowl_top_drawer_cabinet",
+      "kind": "object_bump",
+      "seed": 51,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "fcc479f6e51979f4801a2a3c618d2a60e87379513bbdaa8aebe6d3001a6f3229",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_open_middle_drawer__s52",
+      "cell": "goal_open_middle_drawer",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_goal/open_the_middle_drawer_of_the_cabinet.bddl",
+      "language": "open the middle drawer of the cabinet",
+      "target": "",
+      "receiver": "",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "b86c5388ca780b6ac056ab1821238abd4bcf2a074fd5c758a9ab392bf8c97fcf",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_open_top_drawer_put_bowl__s52",
+      "cell": "goal_open_top_drawer_put_bowl",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl",
+      "language": "open the top drawer and put the bowl inside",
+      "target": "akita_black_bowl_1",
+      "receiver": "wooden_cabinet_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "57f151fd8fbff3074863491723fb45fc6554128b34b730007f93f7012f3e7e47",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_push_plate_front_stove__s52",
+      "cell": "goal_push_plate_front_stove",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_goal/push_the_plate_to_the_front_of_the_stove.bddl",
+      "language": "push the plate to the front of the stove",
+      "target": "plate_1",
+      "receiver": "main_table",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "7b62475f89206a5d05204ec886f9eb574b8055d267d372d772a374b2eb00e12b",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_bowl_on_plate__s52",
+      "cell": "goal_put_bowl_on_plate",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_goal/put_the_bowl_on_the_plate.bddl",
+      "language": "put the bowl on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "66cde64f16838cf47029ed944df2e946e89d208eb294cddd393ab7bdfc0f27c2",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_bowl_on_stove__s52",
+      "cell": "goal_put_bowl_on_stove",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_goal/put_the_bowl_on_the_stove.bddl",
+      "language": "put the bowl on the stove",
+      "target": "akita_black_bowl_1",
+      "receiver": "flat_stove_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "2232d6aca5bb89d8645e501a6d9db06d8c9e565e8017cf04247f5ceb48fc08ab",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_bowl_top_cabinet__s52",
+      "cell": "goal_put_bowl_top_cabinet",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_goal/put_the_bowl_on_top_of_the_cabinet.bddl",
+      "language": "put the bowl on top of the cabinet",
+      "target": "akita_black_bowl_1",
+      "receiver": "wooden_cabinet_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "864b9b663a9229d74d2744489626688d77e6435c24659510ffc9b03c1795dbd3",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_cream_cheese_in_bowl__s52",
+      "cell": "goal_put_cream_cheese_in_bowl",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_goal/put_the_cream_cheese_in_the_bowl.bddl",
+      "language": "put the cream cheese in the bowl",
+      "target": "cream_cheese_1",
+      "receiver": "akita_black_bowl_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "31e532eb4a47ffc92b91d8756a52e4517cadcf2c62b565cc68845e09e0a69143",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_wine_on_rack__s52",
+      "cell": "goal_put_wine_on_rack",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_goal/put_the_wine_bottle_on_the_rack.bddl",
+      "language": "put the wine bottle on the rack",
+      "target": "wine_bottle_1",
+      "receiver": "wine_rack_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "797a15de58f358fcf50c7ca1d9b453d25e73c298686ca119d1702d353522b77a",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_wine_top_cabinet__s52",
+      "cell": "goal_put_wine_top_cabinet",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet.bddl",
+      "language": "put the wine bottle on top of the cabinet",
+      "target": "wine_bottle_1",
+      "receiver": "wooden_cabinet_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "649081f781660d5460e2a02ce3e2e840a93813e47bcb6ec26b1840bc9773f0eb",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_turn_on_stove__s52",
+      "cell": "goal_turn_on_stove",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_goal/turn_on_the_stove.bddl",
+      "language": "turn on the stove",
+      "target": "",
+      "receiver": "",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "607e265d417e6b30726289998d0ece7356b9db46229076694e68c7d3444dfef9",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_alphabet_soup__s52",
+      "cell": "obj_alphabet_soup",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+      "language": "pick up the alphabet soup and place it in the basket",
+      "target": "alphabet_soup_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "f7bcdf26a3b043f531b0e1c8cd417fdf0f2ad25234360910efde8e1af4f1f4f3",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_bbq_sauce__s52",
+      "cell": "obj_bbq_sauce",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket.bddl",
+      "language": "pick up the bbq sauce and place it in the basket",
+      "target": "bbq_sauce_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "00dc2c410fad53f8037911219e6893979327a681e16e522d3523e20484d23eef",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_butter__s52",
+      "cell": "obj_butter",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_object/pick_up_the_butter_and_place_it_in_the_basket.bddl",
+      "language": "pick up the butter and place it in the basket",
+      "target": "butter_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "af7fa2072cbafa2d7823a5fd9ab952ab025802e637a0186bb00a6e23d631f607",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_chocolate_pudding__s52",
+      "cell": "obj_chocolate_pudding",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl",
+      "language": "pick up the chocolate pudding and place it in the basket",
+      "target": "chocolate_pudding_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "be092f123dd202d6d2fd08b12661231edda6336e173a413ebbc64402cf0abacd",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_cream_cheese__s52",
+      "cell": "obj_cream_cheese",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+      "language": "pick up the cream cheese and place it in the basket",
+      "target": "cream_cheese_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "e00a068f4da555be8ca2d7ad65d019917ff6f0b5c1376152c4c3549401da65ce",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_ketchup__s52",
+      "cell": "obj_ketchup",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_object/pick_up_the_ketchup_and_place_it_in_the_basket.bddl",
+      "language": "pick up the ketchup and place it in the basket",
+      "target": "ketchup_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "22a47458b8a8463011e7fcd9848736c3be7ee0249702c8682659f2558c6c51ad",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_milk__s52",
+      "cell": "obj_milk",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl",
+      "language": "pick up the milk and place it in the basket",
+      "target": "milk_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "6c0acd4845dbe65432cf48a9cc780afebd74e5717e2ffd66cf2eedb9ad36b6ab",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_orange_juice__s52",
+      "cell": "obj_orange_juice",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket.bddl",
+      "language": "pick up the orange juice and place it in the basket",
+      "target": "orange_juice_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "9530c80ced025f9dc5c17b9f250ae654129a819df26602818e1b6a5f3565ec7a",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_salad_dressing__s52",
+      "cell": "obj_salad_dressing",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket.bddl",
+      "language": "pick up the salad dressing and place it in the basket",
+      "target": "salad_dressing_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "bd26026db4f40fe200c9cfe4f8dc29066edc1b5c54e148b0bf2c86a7f6575b7f",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_tomato_sauce__s52",
+      "cell": "obj_tomato_sauce",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+      "language": "pick up the tomato sauce and place it in the basket",
+      "target": "tomato_sauce_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "b9ef71619759bf8d020e474c686596b1c83db35e7a6741bf05e79edfa0a7342f",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_between__s52",
+      "cell": "spa_bowl_between",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "9120090a7b0d554255c5d7b658f08dd65d19c060c388803ace02fa4677f3f1e0",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_cookie_box__s52",
+      "cell": "spa_bowl_cookie_box",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl next to the cookie box and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "b8e853bb5556ea979ea80e3cd83f91a915216933e18fe46c860ede9502159854",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_next_to_plate__s52",
+      "cell": "spa_bowl_next_to_plate",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl next to the plate and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "03b397927ff963d0ce7b6805ac23a34ad357ab0863ee1226825cb954d31b9bae",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_next_to_ramekin__s52",
+      "cell": "spa_bowl_next_to_ramekin",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl next to the ramekin and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "2aa955a8a681479a8b933fa7ddf0ce81eb77deb0dbc37ef1123a94a822fade89",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_on_cookie_box__s52",
+      "cell": "spa_bowl_on_cookie_box",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl on the cookie box and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "94576ebfad5b01963865674a8cf44a39517985a596f3a86b179a131eef182812",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_on_ramekin__s52",
+      "cell": "spa_bowl_on_ramekin",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl on the ramekin and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "b27a223db58ded1a245ddd3b734ce249eacde966cdd8d06842a0d6cc9a3fefea",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_on_stove__s52",
+      "cell": "spa_bowl_on_stove",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl on the stove and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "af80564aba33ccafdd26204be6845767aca91b46c758a1bb6db36c18351d7532",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_on_wooden_cabinet__s52",
+      "cell": "spa_bowl_on_wooden_cabinet",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "40f7019e85ea4ddce41b0cc9bc43df2992d4da43c5804831316402c24171e9ee",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_table_center__s52",
+      "cell": "spa_bowl_table_center",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl from table center and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "5f5b96c8c39bdfcdbf70cb50e5183fb12493615f0fb8946bd6e54e3721df5376",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_top_drawer_cabinet__s52",
+      "cell": "spa_bowl_top_drawer_cabinet",
+      "kind": "object_bump",
+      "seed": 52,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "fcc479f6e51979f4801a2a3c618d2a60e87379513bbdaa8aebe6d3001a6f3229",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_open_middle_drawer__s53",
+      "cell": "goal_open_middle_drawer",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_goal/open_the_middle_drawer_of_the_cabinet.bddl",
+      "language": "open the middle drawer of the cabinet",
+      "target": "",
+      "receiver": "",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "b86c5388ca780b6ac056ab1821238abd4bcf2a074fd5c758a9ab392bf8c97fcf",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_open_top_drawer_put_bowl__s53",
+      "cell": "goal_open_top_drawer_put_bowl",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl",
+      "language": "open the top drawer and put the bowl inside",
+      "target": "akita_black_bowl_1",
+      "receiver": "wooden_cabinet_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "57f151fd8fbff3074863491723fb45fc6554128b34b730007f93f7012f3e7e47",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_push_plate_front_stove__s53",
+      "cell": "goal_push_plate_front_stove",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_goal/push_the_plate_to_the_front_of_the_stove.bddl",
+      "language": "push the plate to the front of the stove",
+      "target": "plate_1",
+      "receiver": "main_table",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "7b62475f89206a5d05204ec886f9eb574b8055d267d372d772a374b2eb00e12b",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_bowl_on_plate__s53",
+      "cell": "goal_put_bowl_on_plate",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_goal/put_the_bowl_on_the_plate.bddl",
+      "language": "put the bowl on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "66cde64f16838cf47029ed944df2e946e89d208eb294cddd393ab7bdfc0f27c2",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_bowl_on_stove__s53",
+      "cell": "goal_put_bowl_on_stove",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_goal/put_the_bowl_on_the_stove.bddl",
+      "language": "put the bowl on the stove",
+      "target": "akita_black_bowl_1",
+      "receiver": "flat_stove_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "2232d6aca5bb89d8645e501a6d9db06d8c9e565e8017cf04247f5ceb48fc08ab",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_bowl_top_cabinet__s53",
+      "cell": "goal_put_bowl_top_cabinet",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_goal/put_the_bowl_on_top_of_the_cabinet.bddl",
+      "language": "put the bowl on top of the cabinet",
+      "target": "akita_black_bowl_1",
+      "receiver": "wooden_cabinet_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "864b9b663a9229d74d2744489626688d77e6435c24659510ffc9b03c1795dbd3",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_cream_cheese_in_bowl__s53",
+      "cell": "goal_put_cream_cheese_in_bowl",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_goal/put_the_cream_cheese_in_the_bowl.bddl",
+      "language": "put the cream cheese in the bowl",
+      "target": "cream_cheese_1",
+      "receiver": "akita_black_bowl_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "31e532eb4a47ffc92b91d8756a52e4517cadcf2c62b565cc68845e09e0a69143",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_wine_on_rack__s53",
+      "cell": "goal_put_wine_on_rack",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_goal/put_the_wine_bottle_on_the_rack.bddl",
+      "language": "put the wine bottle on the rack",
+      "target": "wine_bottle_1",
+      "receiver": "wine_rack_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "797a15de58f358fcf50c7ca1d9b453d25e73c298686ca119d1702d353522b77a",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_put_wine_top_cabinet__s53",
+      "cell": "goal_put_wine_top_cabinet",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet.bddl",
+      "language": "put the wine bottle on top of the cabinet",
+      "target": "wine_bottle_1",
+      "receiver": "wooden_cabinet_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "649081f781660d5460e2a02ce3e2e840a93813e47bcb6ec26b1840bc9773f0eb",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__goal_turn_on_stove__s53",
+      "cell": "goal_turn_on_stove",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_goal/turn_on_the_stove.bddl",
+      "language": "turn on the stove",
+      "target": "",
+      "receiver": "",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "607e265d417e6b30726289998d0ece7356b9db46229076694e68c7d3444dfef9",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_alphabet_soup__s53",
+      "cell": "obj_alphabet_soup",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+      "language": "pick up the alphabet soup and place it in the basket",
+      "target": "alphabet_soup_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "f7bcdf26a3b043f531b0e1c8cd417fdf0f2ad25234360910efde8e1af4f1f4f3",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_bbq_sauce__s53",
+      "cell": "obj_bbq_sauce",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket.bddl",
+      "language": "pick up the bbq sauce and place it in the basket",
+      "target": "bbq_sauce_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "00dc2c410fad53f8037911219e6893979327a681e16e522d3523e20484d23eef",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_butter__s53",
+      "cell": "obj_butter",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_object/pick_up_the_butter_and_place_it_in_the_basket.bddl",
+      "language": "pick up the butter and place it in the basket",
+      "target": "butter_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "af7fa2072cbafa2d7823a5fd9ab952ab025802e637a0186bb00a6e23d631f607",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_chocolate_pudding__s53",
+      "cell": "obj_chocolate_pudding",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl",
+      "language": "pick up the chocolate pudding and place it in the basket",
+      "target": "chocolate_pudding_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "be092f123dd202d6d2fd08b12661231edda6336e173a413ebbc64402cf0abacd",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_cream_cheese__s53",
+      "cell": "obj_cream_cheese",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+      "language": "pick up the cream cheese and place it in the basket",
+      "target": "cream_cheese_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "e00a068f4da555be8ca2d7ad65d019917ff6f0b5c1376152c4c3549401da65ce",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_ketchup__s53",
+      "cell": "obj_ketchup",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_object/pick_up_the_ketchup_and_place_it_in_the_basket.bddl",
+      "language": "pick up the ketchup and place it in the basket",
+      "target": "ketchup_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "22a47458b8a8463011e7fcd9848736c3be7ee0249702c8682659f2558c6c51ad",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_milk__s53",
+      "cell": "obj_milk",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl",
+      "language": "pick up the milk and place it in the basket",
+      "target": "milk_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "6c0acd4845dbe65432cf48a9cc780afebd74e5717e2ffd66cf2eedb9ad36b6ab",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_orange_juice__s53",
+      "cell": "obj_orange_juice",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket.bddl",
+      "language": "pick up the orange juice and place it in the basket",
+      "target": "orange_juice_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "9530c80ced025f9dc5c17b9f250ae654129a819df26602818e1b6a5f3565ec7a",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_salad_dressing__s53",
+      "cell": "obj_salad_dressing",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket.bddl",
+      "language": "pick up the salad dressing and place it in the basket",
+      "target": "salad_dressing_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "bd26026db4f40fe200c9cfe4f8dc29066edc1b5c54e148b0bf2c86a7f6575b7f",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__obj_tomato_sauce__s53",
+      "cell": "obj_tomato_sauce",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+      "language": "pick up the tomato sauce and place it in the basket",
+      "target": "tomato_sauce_1",
+      "receiver": "basket_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "b9ef71619759bf8d020e474c686596b1c83db35e7a6741bf05e79edfa0a7342f",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_between__s53",
+      "cell": "spa_bowl_between",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "9120090a7b0d554255c5d7b658f08dd65d19c060c388803ace02fa4677f3f1e0",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_cookie_box__s53",
+      "cell": "spa_bowl_cookie_box",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl next to the cookie box and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "b8e853bb5556ea979ea80e3cd83f91a915216933e18fe46c860ede9502159854",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_next_to_plate__s53",
+      "cell": "spa_bowl_next_to_plate",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl next to the plate and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "03b397927ff963d0ce7b6805ac23a34ad357ab0863ee1226825cb954d31b9bae",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_next_to_ramekin__s53",
+      "cell": "spa_bowl_next_to_ramekin",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl next to the ramekin and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "2aa955a8a681479a8b933fa7ddf0ce81eb77deb0dbc37ef1123a94a822fade89",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_on_cookie_box__s53",
+      "cell": "spa_bowl_on_cookie_box",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl on the cookie box and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "94576ebfad5b01963865674a8cf44a39517985a596f3a86b179a131eef182812",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_on_ramekin__s53",
+      "cell": "spa_bowl_on_ramekin",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl on the ramekin and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "b27a223db58ded1a245ddd3b734ce249eacde966cdd8d06842a0d6cc9a3fefea",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_on_stove__s53",
+      "cell": "spa_bowl_on_stove",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl on the stove and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "af80564aba33ccafdd26204be6845767aca91b46c758a1bb6db36c18351d7532",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_on_wooden_cabinet__s53",
+      "cell": "spa_bowl_on_wooden_cabinet",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "40f7019e85ea4ddce41b0cc9bc43df2992d4da43c5804831316402c24171e9ee",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_table_center__s53",
+      "cell": "spa_bowl_table_center",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl from table center and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "5f5b96c8c39bdfcdbf70cb50e5183fb12493615f0fb8946bd6e54e3721df5376",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "id": "object_bump__spa_bowl_top_drawer_cabinet__s53",
+      "cell": "spa_bowl_top_drawer_cabinet",
+      "kind": "object_bump",
+      "seed": 53,
+      "bddl": "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+      "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "target": "akita_black_bowl_1",
+      "receiver": "plate_1",
+      "budget": {
+        "native_horizon": 1000,
+        "llm_extra_steps": 400,
+        "total_horizon": 1400,
+        "llm_enabled": true
+      },
+      "original_program_sha256": "fcc479f6e51979f4801a2a3c618d2a60e87379513bbdaa8aebe6d3001a6f3229",
+      "shim_sha256": "b9826f77e93c46efc832c4b74296144d74950b390012f1c3c1aa52d76b091231",
+      "coordinator_sha256": "b21e26ec63a9520b749efa72f97655133341b9f77a4749945179125fc0aa4e8f",
+      "experience_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    }
+  ]
+}

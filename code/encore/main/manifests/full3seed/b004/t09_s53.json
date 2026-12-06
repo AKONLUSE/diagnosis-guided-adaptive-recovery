@@ -1,0 +1,102 @@
+[
+  {
+    "id": "clean__goal_turn_on_stove__s53",
+    "cell": "goal_turn_on_stove",
+    "kind": "clean",
+    "seed": 53,
+    "bddl": "libero_goal/turn_on_the_stove.bddl",
+    "language": "turn on the stove",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "target_xy_offset__goal_turn_on_stove__s53",
+    "cell": "goal_turn_on_stove",
+    "kind": "target_xy_offset",
+    "seed": 53,
+    "bddl": "libero_goal/turn_on_the_stove.bddl",
+    "language": "turn on the stove",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "target_slow_drift__goal_turn_on_stove__s53",
+    "cell": "goal_turn_on_stove",
+    "kind": "target_slow_drift",
+    "seed": 53,
+    "bddl": "libero_goal/turn_on_the_stove.bddl",
+    "language": "turn on the stove",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "grasp_slip__goal_turn_on_stove__s53",
+    "cell": "goal_turn_on_stove",
+    "kind": "grasp_slip",
+    "seed": 53,
+    "bddl": "libero_goal/turn_on_the_stove.bddl",
+    "language": "turn on the stove",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "retrieve__goal_turn_on_stove__s53",
+    "cell": "goal_turn_on_stove",
+    "kind": "retrieve",
+    "seed": 53,
+    "bddl": "libero_goal/turn_on_the_stove.bddl",
+    "language": "turn on the stove",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "arm_retract__goal_turn_on_stove__s53",
+    "cell": "goal_turn_on_stove",
+    "kind": "arm_retract",
+    "seed": 53,
+    "bddl": "libero_goal/turn_on_the_stove.bddl",
+    "language": "turn on the stove",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "object_bump__goal_turn_on_stove__s53",
+    "cell": "goal_turn_on_stove",
+    "kind": "object_bump",
+    "seed": 53,
+    "bddl": "libero_goal/turn_on_the_stove.bddl",
+    "language": "turn on the stove",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "target_tipover__goal_turn_on_stove__s53",
+    "cell": "goal_turn_on_stove",
+    "kind": "target_tipover",
+    "seed": 53,
+    "bddl": "libero_goal/turn_on_the_stove.bddl",
+    "language": "turn on the stove",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "receptacle_relocate_06__goal_turn_on_stove__s53",
+    "cell": "goal_turn_on_stove",
+    "kind": "receptacle_relocate_06",
+    "seed": 53,
+    "bddl": "libero_goal/turn_on_the_stove.bddl",
+    "language": "turn on the stove",
+    "target": "",
+    "receiver": ""
+  },
+  {
+    "id": "receptacle_relocate_12__goal_turn_on_stove__s53",
+    "cell": "goal_turn_on_stove",
+    "kind": "receptacle_relocate_12",
+    "seed": 53,
+    "bddl": "libero_goal/turn_on_the_stove.bddl",
+    "language": "turn on the stove",
+    "target": "",
+    "receiver": ""
+  }
+]

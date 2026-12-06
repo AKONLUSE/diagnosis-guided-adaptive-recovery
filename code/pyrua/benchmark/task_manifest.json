@@ -1,0 +1,713 @@
+{
+  "seed": 51,
+  "selected_count": 27,
+  "run_count": 54,
+  "tasks": [
+    {
+      "suite": "libero_spatial",
+      "task": 0,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "goal": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "9b59eb1287802868ad9bc78d58e6d36d4ba31134e679cfdbdf4b0feb660c959b",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_spatial",
+      "task": 1,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the black bowl next to the ramekin and place it on the plate",
+      "goal": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "53a7516571412a2f46a27cbf8482d3b76dbad4221858c8f6b565d506c274e61d",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_spatial",
+      "task": 2,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the black bowl from table center and place it on the plate",
+      "goal": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "5e19880ebc844f86b89f63b172aab0b7a89f85b6e6955891f544f0ea7d0795d5",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_spatial",
+      "task": 3,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the black bowl on the cookie box and place it on the plate",
+      "goal": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "3d4ccf070c3d9883ae0676f2d888588f98c696ddad71b7694f47c379fc99ef36",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_spatial",
+      "task": 4,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "goal": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "4371189e11d9fd29bb548ab9a8adcd741bb0ce41bb66c612672d0e8cb29a52a9",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_spatial",
+      "task": 5,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the black bowl on the ramekin and place it on the plate",
+      "goal": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "10239815a9d18ad53e09365d453a362ee54d29ca276e04eef411cf1db8d72940",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_spatial",
+      "task": 6,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the black bowl next to the cookie box and place it on the plate",
+      "goal": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "566c65596f3472e752e6522817bff51bbf3ce5159d7bec1d3554e5ead46b1e55",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_spatial",
+      "task": 7,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the black bowl on the stove and place it on the plate",
+      "goal": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "dd11837141a30d874ebbbfaae20e91ecc67ec85ab3872ceb4cff3abfcbef7cb0",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_spatial",
+      "task": 8,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the black bowl next to the plate and place it on the plate",
+      "goal": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "c8fbb9effa27b947d04d26862d75273d93cac1806734e53836cd472a08aec1fe",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_spatial",
+      "task": 9,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "goal": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "5293e759381b477e126beaf83d738542bbd4d93f522a3eead1066e612bad4a8c",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_goal",
+      "task": 0,
+      "seed": 51,
+      "selected": false,
+      "language": "open the middle drawer of the cabinet",
+      "goal": [
+        [
+          "open",
+          "wooden_cabinet_1_middle_region"
+        ]
+      ],
+      "movable_transfer_goals": [],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_goal/open_the_middle_drawer_of_the_cabinet.bddl",
+      "bddl_sha256": "832ab48ec476807c767e8985666e295700f92d1f8daeae1c34eee1e75293769b",
+      "reason": "NO_MOVABLE_TRANSFER_GOAL"
+    },
+    {
+      "suite": "libero_goal",
+      "task": 1,
+      "seed": 51,
+      "selected": true,
+      "language": "put the bowl on the stove",
+      "goal": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "flat_stove_1_cook_region"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "flat_stove_1_cook_region"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_goal/put_the_bowl_on_the_stove.bddl",
+      "bddl_sha256": "c6812d6c988be830412aa6fc4801af04d60f8c4565d2625763b6a0f2b843a87f",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_goal",
+      "task": 2,
+      "seed": 51,
+      "selected": true,
+      "language": "put the wine bottle on top of the cabinet",
+      "goal": [
+        [
+          "on",
+          "wine_bottle_1",
+          "wooden_cabinet_1_top_side"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "wine_bottle_1",
+          "wooden_cabinet_1_top_side"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet.bddl",
+      "bddl_sha256": "2ef6f403a8451e216af44158c1a6c975cf8e5058ad02d78367ac0be443d096fe",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_goal",
+      "task": 3,
+      "seed": 51,
+      "selected": true,
+      "language": "open the top drawer and put the bowl inside",
+      "goal": [
+        [
+          "in",
+          "akita_black_bowl_1",
+          "wooden_cabinet_1_top_region"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "in",
+          "akita_black_bowl_1",
+          "wooden_cabinet_1_top_region"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl",
+      "bddl_sha256": "3056e4dc72ee590432cfb18c610fd077a572c8b8f256e45328031005dd0b6757",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_goal",
+      "task": 4,
+      "seed": 51,
+      "selected": true,
+      "language": "put the bowl on top of the cabinet",
+      "goal": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "wooden_cabinet_1_top_side"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "wooden_cabinet_1_top_side"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_goal/put_the_bowl_on_top_of_the_cabinet.bddl",
+      "bddl_sha256": "2ffba859a154f50c3c99ffb3420743fa5aa65c70bf7d4cd26f5bc81d07be5713",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_goal",
+      "task": 5,
+      "seed": 51,
+      "selected": false,
+      "language": "push the plate to the front of the stove",
+      "goal": [
+        [
+          "on",
+          "plate_1",
+          "main_table_stove_front_region"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "plate_1",
+          "main_table_stove_front_region"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_goal/push_the_plate_to_the_front_of_the_stove.bddl",
+      "bddl_sha256": "26f22f8ad39a4b2b344b049115c45661a877fa0b4821fb78246725e7e87d8c0b",
+      "reason": "PUSH_ONLY"
+    },
+    {
+      "suite": "libero_goal",
+      "task": 6,
+      "seed": 51,
+      "selected": true,
+      "language": "put the cream cheese in the bowl",
+      "goal": [
+        [
+          "on",
+          "cream_cheese_1",
+          "akita_black_bowl_1"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "cream_cheese_1",
+          "akita_black_bowl_1"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_goal/put_the_cream_cheese_in_the_bowl.bddl",
+      "bddl_sha256": "81c54eace32b92466598103b3b6e8435ce90f10996ef18cec4a35fe6c4d31a98",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_goal",
+      "task": 7,
+      "seed": 51,
+      "selected": false,
+      "language": "turn on the stove",
+      "goal": [
+        [
+          "turnon",
+          "flat_stove_1"
+        ]
+      ],
+      "movable_transfer_goals": [],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_goal/turn_on_the_stove.bddl",
+      "bddl_sha256": "cbd2a0514d53226c5d09e17af40b22935d4cb6ff8fdaff0d55f555de1adecc13",
+      "reason": "NO_MOVABLE_TRANSFER_GOAL"
+    },
+    {
+      "suite": "libero_goal",
+      "task": 8,
+      "seed": 51,
+      "selected": true,
+      "language": "put the bowl on the plate",
+      "goal": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "akita_black_bowl_1",
+          "plate_1"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_goal/put_the_bowl_on_the_plate.bddl",
+      "bddl_sha256": "358b7781437e412c67d6a7648c1c28796b6b1bf117a25e61316cb8dfeb940e5b",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_goal",
+      "task": 9,
+      "seed": 51,
+      "selected": true,
+      "language": "put the wine bottle on the rack",
+      "goal": [
+        [
+          "on",
+          "wine_bottle_1",
+          "wine_rack_1_top_region"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "on",
+          "wine_bottle_1",
+          "wine_rack_1_top_region"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_goal/put_the_wine_bottle_on_the_rack.bddl",
+      "bddl_sha256": "3d3ee18139056aa3780572cde17b1c50dc20ae0d299403f65e514e8471ba0e8e",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_object",
+      "task": 0,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the alphabet soup and place it in the basket",
+      "goal": [
+        [
+          "in",
+          "alphabet_soup_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "in",
+          "alphabet_soup_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+      "bddl_sha256": "df088984da13131f8332ee0f13a7896c6a97afd02ee5007a42e8fc5e0893571e",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_object",
+      "task": 1,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the cream cheese and place it in the basket",
+      "goal": [
+        [
+          "in",
+          "cream_cheese_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "in",
+          "cream_cheese_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+      "bddl_sha256": "7019f37ee158d67a21338a6df0c441dd8f84979b946b5e20bb49463ef0508ea2",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_object",
+      "task": 2,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the salad dressing and place it in the basket",
+      "goal": [
+        [
+          "in",
+          "salad_dressing_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "in",
+          "salad_dressing_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket.bddl",
+      "bddl_sha256": "024978e9e8f43a49b49d0965f4f426d364ce056307f0fcf5733dc4682fac437a",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_object",
+      "task": 3,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the bbq sauce and place it in the basket",
+      "goal": [
+        [
+          "in",
+          "bbq_sauce_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "in",
+          "bbq_sauce_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket.bddl",
+      "bddl_sha256": "8a7e37b76fce5621e649e260dbcfcec7ce2f9a055ca09a4f1ebaf5ca74a739c2",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_object",
+      "task": 4,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the ketchup and place it in the basket",
+      "goal": [
+        [
+          "in",
+          "ketchup_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "in",
+          "ketchup_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_object/pick_up_the_ketchup_and_place_it_in_the_basket.bddl",
+      "bddl_sha256": "4a4e545483a3fe30cf0ef3dc05bfe5e6ad5e37c94b4376dfa73fe1b60e75b319",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_object",
+      "task": 5,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the tomato sauce and place it in the basket",
+      "goal": [
+        [
+          "in",
+          "tomato_sauce_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "in",
+          "tomato_sauce_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+      "bddl_sha256": "b1f4bb69d256a05f693838de46182bb0d3de0de68eec350df1b5b1e76f6c136d",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_object",
+      "task": 6,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the butter and place it in the basket",
+      "goal": [
+        [
+          "in",
+          "butter_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "in",
+          "butter_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_object/pick_up_the_butter_and_place_it_in_the_basket.bddl",
+      "bddl_sha256": "5d8053b40ff33246fdbcc38548db84032c6bb647b4b88b6646d9cf6b73a5006c",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_object",
+      "task": 7,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the milk and place it in the basket",
+      "goal": [
+        [
+          "in",
+          "milk_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "in",
+          "milk_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl",
+      "bddl_sha256": "9910aabf6717e8ba3e24a3f8500d9bce9ee075346ea6961e8fd766f1257d2996",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_object",
+      "task": 8,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the chocolate pudding and place it in the basket",
+      "goal": [
+        [
+          "in",
+          "chocolate_pudding_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "in",
+          "chocolate_pudding_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl",
+      "bddl_sha256": "674ceabc400b7b16d46e8eaf678709d4a633235c7e0a80233775044fe38b19b0",
+      "reason": "GRASP_AND_PLACE"
+    },
+    {
+      "suite": "libero_object",
+      "task": 9,
+      "seed": 51,
+      "selected": true,
+      "language": "pick up the orange juice and place it in the basket",
+      "goal": [
+        [
+          "in",
+          "orange_juice_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "movable_transfer_goals": [
+        [
+          "in",
+          "orange_juice_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "bddl": "/disk/shepherd/pyrua-collision-bridge/runtime/libero_data/bddl_files/libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket.bddl",
+      "bddl_sha256": "6298533e7bcfb83e40779a77fda39216e8cd53f22bf1af6388585dad0abb0b50",
+      "reason": "GRASP_AND_PLACE"
+    }
+  ]
+}

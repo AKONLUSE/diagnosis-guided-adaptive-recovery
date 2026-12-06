@@ -1,0 +1,119 @@
+[
+  {
+    "id": "clean__obj_milk__s51",
+    "cell": "obj_milk",
+    "kind": "clean",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl",
+    "language": "pick up the milk and place it in the basket",
+    "target": "milk_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "target_xy_offset__obj_milk__s51",
+    "cell": "obj_milk",
+    "kind": "target_xy_offset",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl",
+    "language": "pick up the milk and place it in the basket",
+    "target": "milk_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "target_slow_drift__obj_milk__s51",
+    "cell": "obj_milk",
+    "kind": "target_slow_drift",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl",
+    "language": "pick up the milk and place it in the basket",
+    "target": "milk_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "grasp_slip__obj_milk__s51",
+    "cell": "obj_milk",
+    "kind": "grasp_slip",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl",
+    "language": "pick up the milk and place it in the basket",
+    "target": "milk_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "retrieve__obj_milk__s51",
+    "cell": "obj_milk",
+    "kind": "retrieve",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl",
+    "language": "pick up the milk and place it in the basket",
+    "target": "milk_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "arm_retract__obj_milk__s51",
+    "cell": "obj_milk",
+    "kind": "arm_retract",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl",
+    "language": "pick up the milk and place it in the basket",
+    "target": "milk_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "object_bump__obj_milk__s51",
+    "cell": "obj_milk",
+    "kind": "object_bump",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl",
+    "language": "pick up the milk and place it in the basket",
+    "target": "milk_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "target_tipover__obj_milk__s51",
+    "cell": "obj_milk",
+    "kind": "target_tipover",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl",
+    "language": "pick up the milk and place it in the basket",
+    "target": "milk_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "receptacle_relocate_06__obj_milk__s51",
+    "cell": "obj_milk",
+    "kind": "receptacle_relocate_06",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl",
+    "language": "pick up the milk and place it in the basket",
+    "target": "milk_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "receptacle_relocate_12__obj_milk__s51",
+    "cell": "obj_milk",
+    "kind": "receptacle_relocate_12",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl",
+    "language": "pick up the milk and place it in the basket",
+    "target": "milk_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "object_pose_change__obj_milk__s51",
+    "cell": "obj_milk",
+    "kind": "object_pose_change",
+    "seed": 51,
+    "bddl": "libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl",
+    "language": "pick up the milk and place it in the basket",
+    "target": "milk_1",
+    "receiver": "basket_1",
+    "pose": {
+      "suite": "libero_object",
+      "task_id": 7,
+      "asset": "milk",
+      "mode": "tallbox_side",
+      "moved_token": "milk_1"
+    }
+  }
+]

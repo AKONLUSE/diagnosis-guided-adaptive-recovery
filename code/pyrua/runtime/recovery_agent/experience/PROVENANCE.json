@@ -1,0 +1,157 @@
+[
+  {
+    "id": "experience_001",
+    "source_scene": "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_slow_drift__goal_put_wine_on_rack__s51/agent_round_01/scene.json",
+    "source_feedback": [
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_slow_drift__goal_put_wine_on_rack__s51/agent_round_01/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_slow_drift__goal_put_wine_on_rack__s51/agent_round_02/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_slow_drift__goal_put_wine_on_rack__s51/agent_round_03/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_slow_drift__goal_put_wine_on_rack__s51/agent_round_04/execution.json"
+    ],
+    "read_fields": [
+      "scene legacy measured signature",
+      "language relation",
+      "executed action feedback",
+      "planner STOP proposal"
+    ],
+    "excluded": [
+      "GT",
+      "results.jsonl",
+      "benchmark_success",
+      "task IDs as retrieval keys",
+      "event identity",
+      "absolute coordinates"
+    ]
+  },
+  {
+    "id": "experience_002",
+    "source_scene": "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_tipover__obj_milk__s52/agent_round_01/scene.json",
+    "source_feedback": [
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_tipover__obj_milk__s52/agent_round_04/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_tipover__obj_milk__s52/agent_round_05/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_tipover__obj_milk__s52/agent_round_06/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_tipover__obj_milk__s52/agent_round_07/execution.json"
+    ],
+    "read_fields": [
+      "scene legacy measured signature",
+      "language relation",
+      "executed action feedback",
+      "planner STOP proposal"
+    ],
+    "excluded": [
+      "GT",
+      "results.jsonl",
+      "benchmark_success",
+      "task IDs as retrieval keys",
+      "event identity",
+      "absolute coordinates"
+    ]
+  },
+  {
+    "id": "experience_003",
+    "source_scene": "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_01/scene.json",
+    "source_feedback": [
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_01/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_02/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_03/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_04/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_05/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_auto06_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_06/execution.json"
+    ],
+    "read_fields": [
+      "scene legacy measured signature",
+      "language relation",
+      "executed action feedback",
+      "planner STOP proposal"
+    ],
+    "excluded": [
+      "GT",
+      "results.jsonl",
+      "benchmark_success",
+      "task IDs as retrieval keys",
+      "event identity",
+      "absolute coordinates"
+    ]
+  },
+  {
+    "id": "experience_004",
+    "source_scene": "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_slow_drift__goal_put_wine_on_rack__s51/agent_round_01/scene.json",
+    "source_feedback": [
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_slow_drift__goal_put_wine_on_rack__s51/agent_round_01/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_slow_drift__goal_put_wine_on_rack__s51/agent_round_02/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_slow_drift__goal_put_wine_on_rack__s51/agent_round_03/execution.json"
+    ],
+    "read_fields": [
+      "scene legacy measured signature",
+      "language relation",
+      "executed action feedback",
+      "planner STOP proposal"
+    ],
+    "excluded": [
+      "GT",
+      "results.jsonl",
+      "benchmark_success",
+      "task IDs as retrieval keys",
+      "event identity",
+      "absolute coordinates"
+    ]
+  },
+  {
+    "id": "experience_005",
+    "source_scene": "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_tipover__obj_milk__s52/agent_round_01/scene.json",
+    "source_feedback": [
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_tipover__obj_milk__s52/agent_round_01/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_tipover__obj_milk__s52/agent_round_02/execution.json"
+    ],
+    "read_fields": [
+      "scene legacy measured signature",
+      "language relation",
+      "executed action feedback",
+      "planner STOP proposal"
+    ],
+    "excluded": [
+      "GT",
+      "results.jsonl",
+      "benchmark_success",
+      "task IDs as retrieval keys",
+      "event identity",
+      "absolute coordinates"
+    ]
+  },
+  {
+    "id": "experience_006",
+    "source_scene": "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_01/scene.json",
+    "source_feedback": [
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_03/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_04/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_05/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_06/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_07/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_09/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_10/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_12/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_14/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_15/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_16/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_18/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_19/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_22/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_23/execution.json",
+      "/media/dist4T_2/smbu/midtask_perturb/unified_recovery_20261020/llm_final/encore_agent_20261028/results/smoke4_io07_on/target_xy_offset__spa_bowl_next_to_plate__s51/agent_round_25/execution.json"
+    ],
+    "read_fields": [
+      "scene legacy measured signature",
+      "language relation",
+      "executed action feedback",
+      "planner STOP proposal"
+    ],
+    "excluded": [
+      "GT",
+      "results.jsonl",
+      "benchmark_success",
+      "task IDs as retrieval keys",
+      "event identity",
+      "absolute coordinates"
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "target_xy_offset__goal_push_plate_front_stove__s51",
+    "cell": "goal_push_plate_front_stove",
+    "kind": "target_xy_offset",
+    "seed": 51,
+    "bddl": "libero_goal/push_the_plate_to_the_front_of_the_stove.bddl",
+    "language": "push the plate to the front of the stove",
+    "target": "plate_1",
+    "receiver": "main_table"
+  },
+  {
+    "id": "target_slow_drift__goal_push_plate_front_stove__s51",
+    "cell": "goal_push_plate_front_stove",
+    "kind": "target_slow_drift",
+    "seed": 51,
+    "bddl": "libero_goal/push_the_plate_to_the_front_of_the_stove.bddl",
+    "language": "push the plate to the front of the stove",
+    "target": "plate_1",
+    "receiver": "main_table"
+  },
+  {
+    "id": "grasp_slip__goal_push_plate_front_stove__s51",
+    "cell": "goal_push_plate_front_stove",
+    "kind": "grasp_slip",
+    "seed": 51,
+    "bddl": "libero_goal/push_the_plate_to_the_front_of_the_stove.bddl",
+    "language": "push the plate to the front of the stove",
+    "target": "plate_1",
+    "receiver": "main_table"
+  },
+  {
+    "id": "retrieve__goal_push_plate_front_stove__s51",
+    "cell": "goal_push_plate_front_stove",
+    "kind": "retrieve",
+    "seed": 51,
+    "bddl": "libero_goal/push_the_plate_to_the_front_of_the_stove.bddl",
+    "language": "push the plate to the front of the stove",
+    "target": "plate_1",
+    "receiver": "main_table"
+  },
+  {
+    "id": "arm_retract__goal_push_plate_front_stove__s51",
+    "cell": "goal_push_plate_front_stove",
+    "kind": "arm_retract",
+    "seed": 51,
+    "bddl": "libero_goal/push_the_plate_to_the_front_of_the_stove.bddl",
+    "language": "push the plate to the front of the stove",
+    "target": "plate_1",
+    "receiver": "main_table"
+  },
+  {
+    "id": "object_bump__goal_push_plate_front_stove__s51",
+    "cell": "goal_push_plate_front_stove",
+    "kind": "object_bump",
+    "seed": 51,
+    "bddl": "libero_goal/push_the_plate_to_the_front_of_the_stove.bddl",
+    "language": "push the plate to the front of the stove",
+    "target": "plate_1",
+    "receiver": "main_table"
+  },
+  {
+    "id": "target_tipover__goal_push_plate_front_stove__s51",
+    "cell": "goal_push_plate_front_stove",
+    "kind": "target_tipover",
+    "seed": 51,
+    "bddl": "libero_goal/push_the_plate_to_the_front_of_the_stove.bddl",
+    "language": "push the plate to the front of the stove",
+    "target": "plate_1",
+    "receiver": "main_table"
+  },
+  {
+    "id": "receptacle_relocate_12__goal_push_plate_front_stove__s51",
+    "cell": "goal_push_plate_front_stove",
+    "kind": "receptacle_relocate_12",
+    "seed": 51,
+    "bddl": "libero_goal/push_the_plate_to_the_front_of_the_stove.bddl",
+    "language": "push the plate to the front of the stove",
+    "target": "plate_1",
+    "receiver": "main_table"
+  }
+]

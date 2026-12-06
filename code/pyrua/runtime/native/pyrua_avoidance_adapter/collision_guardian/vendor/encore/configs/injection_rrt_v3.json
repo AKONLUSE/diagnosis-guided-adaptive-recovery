@@ -1,0 +1,93 @@
+{
+  "version": "task-preserving-v3",
+  "planner": "independent-joint-rrt-connect",
+  "rrt_step_rad": 0.25,
+  "rrt_resolution_rad": 0.025,
+  "rrt_samples": 2500,
+  "rrt_timeout_s": 8.0,
+  "witnesses_per_motion": 12,
+  "max_motions": 8,
+  "witness_timeout_s": 240.0,
+  "swept_margin_m": 0.006,
+  "swept_grid_m": 0.002,
+  "via_offset_m": [
+    0.1,
+    0.28
+  ],
+  "minimum_path_separation_m": 0.03,
+  "max_counterfactuals_per_witness": 16,
+  "max_counterfactuals_per_case": 128,
+  "size_bank_m": [
+    [
+      0.2,
+      0.016,
+      0.16
+    ],
+    [
+      0.14,
+      0.012,
+      0.12
+    ],
+    [
+      0.09,
+      0.008,
+      0.08
+    ],
+    [
+      0.06,
+      0.008,
+      0.06
+    ],
+    [
+      0.04,
+      0.006,
+      0.04
+    ]
+  ],
+  "angles_deg": [
+    0.0,
+    20.0,
+    -20.0,
+    35.0,
+    -35.0
+  ],
+  "target_injection_success_rate": 0.9,
+  "original_task_failure_required": true,
+  "failed_native_goal_required": false,
+  "collision_before_witness_required": false,
+  "evaluated_method_used_for_generation": false,
+  "runtime_geometry_adaptation": false,
+  "planner_revision": "goal-columns-independent-growth-mixed-rrt-v3",
+  "via_ik_seed_sigmas_rad": [
+    0.0,
+    0.06,
+    0.15
+  ],
+  "via_displacement_scales": [
+    1.0,
+    0.75,
+    0.55
+  ],
+  "interception_groups": [
+    "tool",
+    "arm"
+  ],
+  "max_counterfactuals_per_group": 4,
+  "goal_access_constraint_required": true,
+  "goal_access_margin_m": 0.005,
+  "goal_access_scope": "current-and-remaining-native-command-goals",
+  "independent_dimension_growth": true,
+  "growth_seed_count": 4,
+  "growth_max_size_m": [
+    0.6,
+    0.04,
+    0.5
+  ],
+  "max_growth_counterfactuals_per_group": 4,
+  "witness_styles": [
+    "endpoint-offset",
+    "single-midpoint",
+    "offset-mid-rotation"
+  ],
+  "preserve_interaction_suffix": true
+}

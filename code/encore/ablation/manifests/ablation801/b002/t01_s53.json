@@ -1,0 +1,99 @@
+[
+  {
+    "id": "target_xy_offset__goal_open_top_drawer_put_bowl__s53",
+    "cell": "goal_open_top_drawer_put_bowl",
+    "kind": "target_xy_offset",
+    "seed": 53,
+    "bddl": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl",
+    "language": "open the top drawer and put the bowl inside",
+    "target": "akita_black_bowl_1",
+    "receiver": "wooden_cabinet_1"
+  },
+  {
+    "id": "target_slow_drift__goal_open_top_drawer_put_bowl__s53",
+    "cell": "goal_open_top_drawer_put_bowl",
+    "kind": "target_slow_drift",
+    "seed": 53,
+    "bddl": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl",
+    "language": "open the top drawer and put the bowl inside",
+    "target": "akita_black_bowl_1",
+    "receiver": "wooden_cabinet_1"
+  },
+  {
+    "id": "grasp_slip__goal_open_top_drawer_put_bowl__s53",
+    "cell": "goal_open_top_drawer_put_bowl",
+    "kind": "grasp_slip",
+    "seed": 53,
+    "bddl": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl",
+    "language": "open the top drawer and put the bowl inside",
+    "target": "akita_black_bowl_1",
+    "receiver": "wooden_cabinet_1"
+  },
+  {
+    "id": "retrieve__goal_open_top_drawer_put_bowl__s53",
+    "cell": "goal_open_top_drawer_put_bowl",
+    "kind": "retrieve",
+    "seed": 53,
+    "bddl": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl",
+    "language": "open the top drawer and put the bowl inside",
+    "target": "akita_black_bowl_1",
+    "receiver": "wooden_cabinet_1"
+  },
+  {
+    "id": "arm_retract__goal_open_top_drawer_put_bowl__s53",
+    "cell": "goal_open_top_drawer_put_bowl",
+    "kind": "arm_retract",
+    "seed": 53,
+    "bddl": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl",
+    "language": "open the top drawer and put the bowl inside",
+    "target": "akita_black_bowl_1",
+    "receiver": "wooden_cabinet_1"
+  },
+  {
+    "id": "object_bump__goal_open_top_drawer_put_bowl__s53",
+    "cell": "goal_open_top_drawer_put_bowl",
+    "kind": "object_bump",
+    "seed": 53,
+    "bddl": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl",
+    "language": "open the top drawer and put the bowl inside",
+    "target": "akita_black_bowl_1",
+    "receiver": "wooden_cabinet_1"
+  },
+  {
+    "id": "target_tipover__goal_open_top_drawer_put_bowl__s53",
+    "cell": "goal_open_top_drawer_put_bowl",
+    "kind": "target_tipover",
+    "seed": 53,
+    "bddl": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl",
+    "language": "open the top drawer and put the bowl inside",
+    "target": "akita_black_bowl_1",
+    "receiver": "wooden_cabinet_1"
+  },
+  {
+    "id": "receptacle_relocate_12__goal_open_top_drawer_put_bowl__s53",
+    "cell": "goal_open_top_drawer_put_bowl",
+    "kind": "receptacle_relocate_12",
+    "seed": 53,
+    "bddl": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl",
+    "language": "open the top drawer and put the bowl inside",
+    "target": "akita_black_bowl_1",
+    "receiver": "wooden_cabinet_1"
+  },
+  {
+    "id": "object_pose_change__goal_open_top_drawer_put_bowl__s53",
+    "cell": "goal_open_top_drawer_put_bowl",
+    "kind": "object_pose_change",
+    "seed": 53,
+    "bddl": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl",
+    "language": "open the top drawer and put the bowl inside",
+    "target": "akita_black_bowl_1",
+    "receiver": "wooden_cabinet_1",
+    "pose": {
+      "suite": "libero_goal",
+      "task_id": 3,
+      "asset": "akita_black_bowl",
+      "mode": "bowl_invert",
+      "moved_token": "akita_black_bowl_1"
+    }
+  }
+]

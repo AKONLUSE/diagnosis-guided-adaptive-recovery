@@ -1,0 +1,56 @@
+{
+  "schema": "pyrua-baseline-accepted-existing-diffs-v1",
+  "policy": "Only these exact baseline paths and current SHA-256 values are accepted. Any additional path or byte change blocks the seed-bank runner.",
+  "reviewed_at": "2026-10-29T03:08:25.261155+00:00",
+  "files": [
+    {
+      "path": "pyrua_avoidance_adapter/avoidance/worker.py",
+      "expected_sha256": "dad0f6d5d863e657d4a141d9ac857ba71f5323b285c4a71a983b773ea69cf3e4",
+      "accepted_current_sha256": "89a33304bbf043df73116f069fe76e024c39bebe15c528a20d01d1e8dd220a4b",
+      "origin": "User-authorized adapter-only collision recovery changes (2026-10-28).",
+      "review": "User-authorized collision fixes: use the absolute normalized GMO threshold (default 0.7); preserve calibration statistics and source files."
+    },
+    {
+      "path": "pyrua_avoidance_adapter/avoidance/adapter.py",
+      "expected_sha256": "b9a08600111568c8ae89258b171e65e9ed117dd84a89c9d326e67bed74c072b9",
+      "accepted_current_sha256": "7ecccdc271b2280f409fe14bf211e4e8ac6db157d3ad02370ae845eca4a95eae",
+      "origin": "User-authorized adapter-only collision recovery changes (2026-10-28).",
+      "review": "User-authorized collision fixes: independent current GT hold evidence, continue uncertain closed-gripper recovery with a conservative payload, and delegate interrupted explicit motions to OBB endpoints."
+    },
+    {
+      "path": "pyrua_avoidance_adapter/runtime/env_server.py",
+      "expected_sha256": "38d23326288284e9240b803e566b6a02ce476a9a06f9a2a401af5d74df5fdff9",
+      "accepted_current_sha256": "457f9993efea49f12547fd355224d45d6fdafcfd307ff8bb1a9d5f67b9d122bd",
+      "origin": "Pre-existing PyRUA collision-port adaptation in this delivery package.",
+      "review": "Allowlisted sensor-only RPC extension layered over the native environment server."
+    },
+    {
+      "path": "pyrua_avoidance_adapter/guardian_avoidance_rpent.py",
+      "expected_sha256": "cd7d1910ba6041ef368a1dac1cfdf68bdf654e6e11e64b3e8f447dc3cfa8430e",
+      "accepted_current_sha256": "2624bd9a8ac42c60d7afd2e115904438231031e558f50e01747d4dffe99f08b1",
+      "origin": "User-authorized adapter-only collision recovery changes (2026-10-28).",
+      "review": "User-authorized collision fixes: connect the single Adapter transaction owner to OBB endpoint recovery for move_to and move_pose without enabling legacy."
+    },
+    {
+      "path": "pyrua_avoidance_adapter/avoidance/planner.py",
+      "expected_sha256": "483e72bde015143dbed0e9b3f484b8d5544f72846c8240ccec3cb95e89549a9e",
+      "accepted_current_sha256": "2ac7935715dcabd0afe0780db52eb9884d40ce165de47d0e890b5949ad364afd",
+      "origin": "Pre-existing PyRUA collision-port adaptation in this delivery package.",
+      "review": "Uses the shared conservative tool envelope and exposes the exact fresh planning scene for route enforcement."
+    },
+    {
+      "path": "pyrua_avoidance_adapter/avoidance/config.py",
+      "expected_sha256": "0265835d121a90a8080919d2ecde72a81b02083ac5ed133582510ac256883592",
+      "accepted_current_sha256": "d4a49bdef0bbac65e85b1db56b1f0b702b9fcf4327cd30ef0f9171364fc0f7b2",
+      "origin": "User-authorized adapter-only collision recovery changes (2026-10-28).",
+      "review": "User-authorized collision fixes: validate the configurable absolute GMO alarm threshold, default 0.7."
+    },
+    {
+      "path": "pyrua_avoidance_adapter/tests/test_adapter.py",
+      "expected_sha256": "a598dea1d6a9595648d1f67932d473f2d75c111b89fd241fe59175d5f7f3fc2e",
+      "accepted_current_sha256": "f5702988992298335a6cb34ad0c2d48a1aadf0f57b286e0fa2080a81b63f9ea0",
+      "origin": "User-authorized adapter-only collision recovery changes (2026-10-28).",
+      "review": "Regression coverage for the authorized uncertain-hold continuation, independent GT hold confirmation, and interrupted motion endpoint handoff."
+    }
+  ]
+}

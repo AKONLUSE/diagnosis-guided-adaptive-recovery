@@ -1,0 +1,45 @@
+{
+  "schema": "pyrua-live-step-config-v1",
+  "mode": "live-step-v1",
+  "insertion_policy": "startup-motion-v1",
+  "startup_observation_steps": 2,
+  "board_size_m": [
+    0.10,
+    0.012,
+    0.20
+  ],
+  "height_above_table_m": [
+    0.02,
+    0.55
+  ],
+  "vertical": true,
+  "orientation_policy": "horizontal_step_normal",
+  "preview_control_steps": 1,
+  "max_candidates": 3,
+  "initial_clearance_m": 0.005,
+  "operation_padding_xy_m": 0.04,
+  "payload_lift_clearance_m": 0.02,
+  "min_free_horizontal_displacement_m": 0.001,
+  "max_vertical_to_horizontal_displacement": 1.0,
+  "max_tool_rotation_rad": 0.1,
+  "subject_policy": "tool-or-payload-v2",
+  "transport_progress_max": 1.0,
+  "phase_progress_max": 1.0,
+  "candidate_z_offsets_m": [
+    -0.05,
+    0.0
+  ],
+  "contact_force_threshold_n": 0.1,
+  "min_contact_duration_s": 0.01,
+  "max_forward_progress_ratio": 0.8,
+  "min_forward_progress_reduction_m": 0.001,
+  "max_penetration_m": 0.002,
+  "max_insertions_per_episode": 1,
+  "control_period_s": 0.05,
+  "max_contact_time_s": 0.15,
+  "task_start_cooldown_s": 0.0,
+  "remove_after_crossing": true,
+  "crossing_clearance_m": 0.01,
+  "crossing_confirm_steps": 3,
+  "crossing_policy": "finite-board-passage-v2"
+}

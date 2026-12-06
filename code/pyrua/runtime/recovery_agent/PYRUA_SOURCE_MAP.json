@@ -1,0 +1,226 @@
+{
+  "source_root": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent",
+  "files": [
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/SOURCE_MAP.json",
+      "destination": "runtime/recovery_agent/SOURCE_MAP.json",
+      "source_sha256": "d53104ca2f84e6ec74c96a7bb21b54eaf2b6f9aec9141026c2d33fd2c2213905",
+      "destination_sha256": "d53104ca2f84e6ec74c96a7bb21b54eaf2b6f9aec9141026c2d33fd2c2213905",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/__init__.py",
+      "destination": "runtime/recovery_agent/__init__.py",
+      "source_sha256": "7da7619dac3a235126a5f193939bd2d884173c92c6cb5df9f267940cf7fa0144",
+      "destination_sha256": "7da7619dac3a235126a5f193939bd2d884173c92c6cb5df9f267940cf7fa0144",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/agent_contract.py",
+      "destination": "runtime/recovery_agent/agent_contract.py",
+      "source_sha256": "c72132b475d619248e8527b3d1ce416ad2ba4cd6bda63f25a627a398388fc8c0",
+      "destination_sha256": "e7cbc6052c67136867e8eb72092a74be15610d3213f084dfdb0b9bd0801da07a",
+      "adaptation": "local exception imports / native budget wording"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/agent_perception.py",
+      "destination": "runtime/recovery_agent/agent_perception.py",
+      "source_sha256": "9a434815d113e5c047d30dbb0d9c83a95870d4a94e2471fe572e6cf8baa639d4",
+      "destination_sha256": "9a434815d113e5c047d30dbb0d9c83a95870d4a94e2471fe572e6cf8baa639d4",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/agent_rpc.py",
+      "destination": "runtime/recovery_agent/agent_rpc.py",
+      "source_sha256": "446c3dfbf6ced4f43c6729ccada523ff40a272ff7b1554d7cbf501152d1ed4a9",
+      "destination_sha256": "446c3dfbf6ced4f43c6729ccada523ff40a272ff7b1554d7cbf501152d1ed4a9",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/attachment_state.py",
+      "destination": "runtime/recovery_agent/attachment_state.py",
+      "source_sha256": "d2e36efbfae5aa610abf7a03660d03080ca6d7265affc0a59f7c246cdda39874",
+      "destination_sha256": "d2e36efbfae5aa610abf7a03660d03080ca6d7265affc0a59f7c246cdda39874",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/budget.py",
+      "destination": "runtime/recovery_agent/budget.py",
+      "source_sha256": "715a16417b2bb0dfdea7a77441c13002fa1edd6d6773681b79a05f2e9a91e7e7",
+      "destination_sha256": "8b0828ad8aa221b92fe854d86d7dde3518c044061ed058563396cedfb590739f",
+      "adaptation": "local exception imports / native budget wording"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/checked_motion.py",
+      "destination": "runtime/recovery_agent/checked_motion.py",
+      "source_sha256": "506218a95769a6ecc81b92f0a597bdbb2ff1cb310c05dd0f4c7c71f628a36685",
+      "destination_sha256": "506218a95769a6ecc81b92f0a597bdbb2ff1cb310c05dd0f4c7c71f628a36685",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/client.py",
+      "destination": "runtime/recovery_agent/client.py",
+      "source_sha256": "7c82a7ab45fda68196bc9c021c7eb9d0448ac44b30d9bfc8409de5b214a59f32",
+      "destination_sha256": "9c5e3cd6bfd3beb6144746291895247ede6de491b2aabc396ba731ad4ecb8feb",
+      "adaptation": "local exception imports / native budget wording"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/configuration.py",
+      "destination": "runtime/recovery_agent/configuration.py",
+      "source_sha256": "9c7b9fc94e3f0cb03eaf0e8217ed77135a8fc3a01c64ad982416f1eee6617a6a",
+      "destination_sha256": "3ed27f934e8fbe968854b29ba9b83cc4a02007a1a7dd12f417333ddd657d9b7b",
+      "adaptation": "Bridge model configuration / safe effective-request logging",
+      "adaptation_reason": "User requested DeepSeek thinking disabled; force reasoning_effort none when disabled and log effective generation options without messages or credentials. Physical control and planner logic unchanged."
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/deepseek_transport.py",
+      "destination": "runtime/recovery_agent/deepseek_transport.py",
+      "source_sha256": "7943713e9cf6880c16ee5f14dc95d1d3538a94a56458e51a10dec84ebf0d9f98",
+      "destination_sha256": "ce9dab2670b856f57c19c6ef4b2fca4449b51e81e25feb862f455bea93f57ab7",
+      "adaptation": "Bridge model configuration / safe effective-request logging",
+      "adaptation_reason": "User requested DeepSeek thinking disabled; force reasoning_effort none when disabled and log effective generation options without messages or credentials. Physical control and planner logic unchanged."
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/diagnosis.py",
+      "destination": "runtime/recovery_agent/diagnosis.py",
+      "source_sha256": "eb4816b134eb577ade2fe14966258f38235eb4c1900edcfa5f61a855b0b8729c",
+      "destination_sha256": "eb4816b134eb577ade2fe14966258f38235eb4c1900edcfa5f61a855b0b8729c",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/encore_agent.py",
+      "destination": "runtime/recovery_agent/encore_agent.py",
+      "source_sha256": "2bfc41679ba3a9a3a2accf1b334f547fcb585eb323035be7abea365c098b8fca",
+      "destination_sha256": "2bfc41679ba3a9a3a2accf1b334f547fcb585eb323035be7abea365c098b8fca",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/episodic_memory.py",
+      "destination": "runtime/recovery_agent/episodic_memory.py",
+      "source_sha256": "87874810caf96bb64c0a641a09510856804afc4b6b936ddf36cf0605ad998148",
+      "destination_sha256": "87874810caf96bb64c0a641a09510856804afc4b6b936ddf36cf0605ad998148",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/errors.py",
+      "destination": "runtime/recovery_agent/errors.py",
+      "source_sha256": "bba734a73918efbe52fdc09fecec20df9054966bf2ae1b4ca0f9c79f1eba194e",
+      "destination_sha256": "90e88651bd4145b796ccf9702e580a476a19e009e8fb81c6c8ac0057b6907143",
+      "adaptation": "local exception imports / native budget wording"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/evidence_verifier.py",
+      "destination": "runtime/recovery_agent/evidence_verifier.py",
+      "source_sha256": "1ef98b602b978847ea45c94937c4b73a84c80006ac59632279dd14621bcbb54a",
+      "destination_sha256": "1ef98b602b978847ea45c94937c4b73a84c80006ac59632279dd14621bcbb54a",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/execution_supervisor.py",
+      "destination": "runtime/recovery_agent/execution_supervisor.py",
+      "source_sha256": "0ff8703dc49158602b4fc3c8967b9213d2128207a0b8762311a7ad99391f8b68",
+      "destination_sha256": "0ff8703dc49158602b4fc3c8967b9213d2128207a0b8762311a7ad99391f8b68",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/experience/PROVENANCE.json",
+      "destination": "runtime/recovery_agent/experience/PROVENANCE.json",
+      "source_sha256": "eb423fa78739065b5c16ed0cf955df931539563e6de17c02dcfc89f1a07e25be",
+      "destination_sha256": "eb423fa78739065b5c16ed0cf955df931539563e6de17c02dcfc89f1a07e25be",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/experience/catalog.json",
+      "destination": "runtime/recovery_agent/experience/catalog.json",
+      "source_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39",
+      "destination_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/glm_peers.py",
+      "destination": "runtime/recovery_agent/glm_peers.py",
+      "source_sha256": "b660c1b2ef02dd2904a01f421f6a57907c0b16d8d723f615c80fd382d72310b2",
+      "destination_sha256": "b660c1b2ef02dd2904a01f421f6a57907c0b16d8d723f615c80fd382d72310b2",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/glm_transport.py",
+      "destination": "runtime/recovery_agent/glm_transport.py",
+      "source_sha256": "794cef2537fd88ff44b88803b123721a9bff4c71d9f6a0d378e2f211ae247844",
+      "adaptation": "Older OpenSSL verified-default TLS fallback",
+      "adaptation_reason": "Retain verified system ECDHE defaults only for UNKNOWN_GROUP on OpenSSL before 3.5. Certificate and hostname checks remain enabled. Original source reference is preserved; the terminal transport is no longer byte-identical to it.",
+      "baseline_destination_sha256": "794cef2537fd88ff44b88803b123721a9bff4c71d9f6a0d378e2f211ae247844",
+      "destination_validation": "Bounded source diff and native-interpreter TLS regression tests; no new digest generated."
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/grasp_geometry.py",
+      "destination": "runtime/recovery_agent/grasp_geometry.py",
+      "source_sha256": "d5ae440f4c69d9d41a66626b16e035713abca826360b2d2420720f956182248f",
+      "destination_sha256": "d5ae440f4c69d9d41a66626b16e035713abca826360b2d2420720f956182248f",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/http_requests.py",
+      "destination": "runtime/recovery_agent/http_requests.py",
+      "source_sha256": "e3c01db28ebb46e9dfc1d7b5457fe17d414e35de4015e9c338b66ace3e6cb7df",
+      "destination_sha256": "e3c01db28ebb46e9dfc1d7b5457fe17d414e35de4015e9c338b66ace3e6cb7df",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/model_roles.py",
+      "destination": "runtime/recovery_agent/model_roles.py",
+      "source_sha256": "9a08acca060e34456db04b231aa4065a661e379778d666cf9130636d2d5f85a0",
+      "destination_sha256": "9a08acca060e34456db04b231aa4065a661e379778d666cf9130636d2d5f85a0",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/plan_state.py",
+      "destination": "runtime/recovery_agent/plan_state.py",
+      "source_sha256": "a3fa15aa44a7e2e3e017214c98808af17104105ee15d488c5c1c961dd4008b36",
+      "destination_sha256": "a3fa15aa44a7e2e3e017214c98808af17104105ee15d488c5c1c961dd4008b36",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/preflight.py",
+      "destination": "runtime/recovery_agent/preflight.py",
+      "source_sha256": "6a79c14cbe0653ce9bb57387f09fe740ff0553629d85c8c6ada13c8830c2cb6f",
+      "destination_sha256": "6a79c14cbe0653ce9bb57387f09fe740ff0553629d85c8c6ada13c8830c2cb6f",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/recovery_handoff.py",
+      "destination": "runtime/recovery_agent/recovery_handoff.py",
+      "source_sha256": "66e0e76cdc0ec0e7ea73feed1125c48b478dd0874765378c741d6910e91e8d60",
+      "destination_sha256": "66e0e76cdc0ec0e7ea73feed1125c48b478dd0874765378c741d6910e91e8d60",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/sensor_frontend.py",
+      "destination": "runtime/recovery_agent/sensor_frontend.py",
+      "source_sha256": "ab7920d836c49bb914cd8f0baa2c97752c45bd0605a51de0f00d5d8c643f4952",
+      "destination_sha256": "ab7920d836c49bb914cd8f0baa2c97752c45bd0605a51de0f00d5d8c643f4952",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/server.py",
+      "destination": "runtime/recovery_agent/server.py",
+      "source_sha256": "7a3f26f8ed11a3c694fe62eb7b377d0099ec1efc531f3760e23c47e5c3dc31df",
+      "destination_sha256": "7a3f26f8ed11a3c694fe62eb7b377d0099ec1efc531f3760e23c47e5c3dc31df",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/skill_runtime.py",
+      "destination": "runtime/recovery_agent/skill_runtime.py",
+      "source_sha256": "ad065345c3689e0789fe4026630821283a77314617a297c4a94fef64d02b01c8",
+      "destination_sha256": "ad065345c3689e0789fe4026630821283a77314617a297c4a94fef64d02b01c8",
+      "adaptation": "direct"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/recovery_agent/target_matching.py",
+      "destination": "runtime/recovery_agent/target_matching.py",
+      "source_sha256": "c9a17a352ea8b5ce0c47c6a482226681eadd3f26f3c9534bdf0cffea4eb3227e",
+      "destination_sha256": "c9a17a352ea8b5ce0c47c6a482226681eadd3f26f3c9534bdf0cffea4eb3227e",
+      "adaptation": "direct"
+    }
+  ]
+}

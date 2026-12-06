@@ -1,0 +1,73 @@
+{
+  "schema": "pyrua-authorized-adapter-changes-v1",
+  "policy": "Only the exact paths and after_sha256 values below are accepted as reviewed adapter changes; every other baseline path remains strict.",
+  "files": [
+    {
+      "path": "pyrua_avoidance_adapter/avoidance/adapter.py",
+      "before_sha256": "b9a08600111568c8ae89258b171e65e9ed117dd84a89c9d326e67bed74c072b9",
+      "after_sha256": "e9f59774690647c089e9ce8f21ad4bd773c5ca03793348f2dfd47153d2b34d21",
+      "origin": "User-authorized collision calibration and live-step-v1 implementation.",
+      "review": "Adds bounded segmented retreat, current GMO release checks, and explicit step-mode recovery boundaries. Review fixes: read fresh GMO sensor packets, fail on missing GMO, and track auxiliary escape progress under the same budget. Follow-up: consumes the shared read-only physical-holding evidence contract; a single fresh negative/empty sample no longer proves loss and no action/model call is added. User-requested crossing follow-up: continue a recovery leg only while recent error decreases and GMO is clear, at most two continuations under the unchanged transaction budget and tolerance. User-requested 2026-10-30 VLA interruption fix: retain commanded escape direction when collision displacement is zero; add an explicit contact-skill handoff after the existing bounded, GMO-cleared retreat when no Cartesian task endpoint exists. The resumed original VLA supplies all following contact actions; known task endpoints retain the existing model-generated over/left/right recovery. User-authorized 2026-10-31 Bridge motion API update: use advertised achieved-orientation recovery motion with 4-cm subgoals through existing native action hooks; retain original per-call and total native-step budgets, prompts, mode selection, detector and recovery decisions. 2026-11-01 user clarification: Collision Guardian accepts RGB-D template plus gripper command evidence only; private GT is reserved for board injection and evaluation. Unconfirmed cargo preserves the calibrated tool envelope without unknown-object inflation. Recovery modes, prompts, endpoints, controller and budgets remain unchanged. User-authorized 2026-11-01 origin retreat follow-up: Cartesian motion uses measured command-origin-to-collision displacement; VLA uses the original skill-entry position across chunks. Near-zero displacement uses a recent sensor-derived effective motion direction, otherwise recovery is explicitly declined. Empty and held retreat require at least 8 cm actual projection plus a fresh released GMO signal, retaining 10 cm target headroom, native API, gripper command, budget, and model behavior. User-authorized 2026-11-03: unify collision holding with the unchanged legacy Guardian. Share the enabled recovery instance, or observe the original pick/transport predicates without recovery when GUARDIAN_ARM is off. RGB-D remains geometry only; command-only carry confirmation is removed. Recovery switches and the separate new Agent remain unchanged. User-authorized conservative detour follow-up (2026-11-03): enforce a 0.42 m minimum sphere independent of holding; remove collision-side holding verification and HOLD_LOST aborts. Preserve original gripper commands, Guardian recovery switches, physical termination, step/event budgets and vendor algorithms. Exact working-tree checkpoint and guarded rollback are recorded separately. User-authorized 2026-11-03 VLA detour integration: restore original calibrated tool/RGB-D payload geometry without a 0.42 m sphere floor; preserve removal of holding gates and preserve all recovery budgets. VLA detour wiring is confined to the project Bridge layer. User clarification: always use the same original calibrated tool envelope for all holding states; ignore attached-payload geometry and do not consult holding evidence for collision endpoint selection or route geometry. Gripper commands and legacy Guardian behavior remain unchanged.",
+      "previous_reviewed_sha256_20261103": "110b9dbaddd5fc1fd3370b4d80d6b2efe5442137122f21c2830c6e6ead66c722",
+      "previous_reviewed_sha256_conservative_no_hold": "651ed729622fa13b1b8d2f5d7c474b5bf7f7a675865d37c3da4f7b96338533cd",
+      "previous_reviewed_sha256_vla_detour": "bfeb1045576b817d40b9f11b3f1ae6f80d8280a8dbea1568521e5d03e4260d02"
+    },
+    {
+      "path": "pyrua_avoidance_adapter/avoidance/config.py",
+      "before_sha256": "0265835d121a90a8080919d2ecde72a81b02083ac5ed133582510ac256883592",
+      "after_sha256": "f4054e3ac2eb85185376aaba664404b53c621cf0e5304fdd5e592815cab05e83",
+      "origin": "User-authorized collision calibration and live-step-v1 implementation.",
+      "review": "Adds the validated retreat configuration while preserving legacy detector and horizon defaults. Follow-up: makes the recovery cap explicit in environment configuration and raises the reviewed cap to 1000 native steps. User-requested crossing follow-up: explicitly bound progress-based per-leg continuations to two. User-requested 2026-10-30 follow-up: set the normalized GMO default to 0.8; calibrated profile bytes and fitted scales remain unchanged."
+    },
+    {
+      "path": "pyrua_avoidance_adapter/avoidance/diagnostic_core.py",
+      "before_sha256": "3951261ea76356a4674fb871c1182c55b14c855222b9f78f048770463c36db5f",
+      "after_sha256": "c180174965ad3f251a7815cf22fd507e31625106d5976776e4e6d06a5eb4a3a6",
+      "origin": "User-authorized collision calibration and live-step-v1 implementation.",
+      "review": "Carries command/actual direction provenance as optional evidence without changing diagnosis rules."
+    },
+    {
+      "path": "pyrua_avoidance_adapter/avoidance/planner.py",
+      "before_sha256": "483e72bde015143dbed0e9b3f484b8d5544f72846c8240ccec3cb95e89549a9e",
+      "after_sha256": "9bdc2f2afc8dcc9449cd75fff3c51e9283a82df433286263762efcfea5730b6c",
+      "origin": "User-authorized collision calibration and live-step-v1 implementation.",
+      "review": "Uses current GT OBB geometry by default and invalidates the planning cache on session, step, payload, and obstacle changes. Review fixes: retain explicit conservative holding state when GT hold confirmation is missing. Follow-up: prefers the dedicated collision planner endpoint, key, and model so a GLM main planner cannot redirect DeepSeek route requests to the wrong provider. User-required model-only correction: every over/left/right proposal invokes the model; saves the exact prompt, response, and model provenance without waypoint generation or repair. Removal semantics are descriptive read-only request context. Finite-board removal correction: describe the runtime finite-top/side passage policy accurately; all waypoint coordinates still come from the model. User-requested 2026-10-30 Encore parity: remove GT scene inputs and temporary-board prompt additions; build OBBs from the synchronized four-view RGB-D capture with the original instances-v2 algorithm, use the exact Encore prompt, save observed frames, and preserve model waypoints without repair. RGB-D failure never falls back to GT. User-requested 2026-10-31 GLM API correction: explicitly send reasoning_effort=low for glm-5.3 models; retain other model request parameters, prompts, geometry and recovery policy. User-requested temporary 2026-10-31 experiment in isolated worktree: GLM-5.3 request budget 8192 and socket timeout 120s, effort low. Other model settings and all avoidance geometry, prompts, controllers and recovery parameters retain their previous values. User-requested 2026-10-31 payload integration repair: consume RGB-D cargo templates with GT held gating, share measured state with endpoint recovery, and retain template tracking across planner instances; unchanged prompts, modes and recovery parameters. User-authorized 2026-10-31 GLM transport repair (修完测试): preserve the exact GLM request body while using the endpoint-scoped X25519 HTTP client, 8s connection and 120s read/write limits, and at most two retries for transport or HTTP 502/503/504 errors. Non-GLM urllib requests, prompts, geometry, strategies, controllers and physical budgets remain unchanged. See docs/glm_http_transport.md and the native SDK and HTTP regression tests. User explicitly requires DeepSeek for the five Spatial runs (2026-11-03): honor the project DeepSeek model and endpoint; use scoped verified X25519 transport and bounded retries, with the same robot controller, Guardian decisions and physical budgets. User-authorized conservative detour follow-up (2026-11-03): enforce a 0.42 m minimum sphere independent of holding; remove collision-side holding verification and HOLD_LOST aborts. Preserve original gripper commands, Guardian recovery switches, physical termination, step/event budgets and vendor algorithms. Exact working-tree checkpoint and guarded rollback are recorded separately. User-authorized 2026-11-03 VLA detour integration: restore original calibrated tool/RGB-D payload geometry without a 0.42 m sphere floor; preserve removal of holding gates and preserve all recovery budgets. VLA detour wiring is confined to the project Bridge layer. User clarification: always use the same original calibrated tool envelope for all holding states; ignore attached-payload geometry and do not consult holding evidence for collision endpoint selection or route geometry. Gripper commands and legacy Guardian behavior remain unchanged.",
+      "previous_reviewed_sha256_20261103_deepseek": "b3b909fc209a62638f8c3bb26fabd42af27a07d224f769d52c805ed0ec468ebb",
+      "previous_reviewed_sha256_conservative_no_hold": "ba2bb716abccfdb96f34a3494043e6d5fe62c4b4a5079ee618d2b1b996ebdd6b",
+      "previous_reviewed_sha256_vla_detour": "c2af53361dd92b6852cc4d47ccf6250e4cd7d2868a185ac360d6df2316c6360d"
+    },
+    {
+      "path": "pyrua_avoidance_adapter/avoidance/worker.py",
+      "before_sha256": "dad0f6d5d863e657d4a141d9ac857ba71f5323b285c4a71a983b773ea69cf3e4",
+      "after_sha256": "f775f7e63ba9cc41e5cf072584ebe66165368355a9f4544942406c22ab402188",
+      "origin": "User-authorized collision calibration and live-step-v1 implementation.",
+      "review": "Adds read-only current score, phase, latch, timestamp, and sample-count telemetry without changing alarm math."
+    },
+    {
+      "path": "pyrua_avoidance_adapter/tests/test_adapter.py",
+      "before_sha256": "a598dea1d6a9595648d1f67932d473f2d75c111b89fd241fe59175d5f7f3fc2e",
+      "after_sha256": "94d5ad80d18387d085df5c5751787a0aecbd1db7b2473ec211f577c9006faef0",
+      "origin": "User-authorized collision calibration and live-step-v1 implementation.",
+      "review": "Updates recovery regression expectations for segmented retreat while retaining original goal handoff coverage. Review fixes: sensor fixture provides current score and fresh sample count for release checks. Follow-up: covers the 1000-step cap and dedicated collision credential routing. Holding follow-up: supplies the complete GT hold packet so the reviewed adapter consumes identity-bearing evidence. Crossing follow-up tests cover continued progress, immediate stalled failure and unchanged physical budget enforcement. 2026-11-01: replace the active adapter GT-positive fixture with the sensor-only RGB-D template and gripper-command contract; separate regressions require rejection of private GT packets."
+    },
+    {
+      "path": "pyrua_avoidance_adapter/guardian_avoidance_rpent.py",
+      "before_sha256": "cd7d1910ba6041ef368a1dac1cfdf68bdf654e6e11e64b3e8f447dc3cfa8430e",
+      "after_sha256": "4a927899e195b1f2982ee689fffc0842cdb719807706cc97e6c9c3cc554c4b23",
+      "origin": "User-authorized unified all-Guardian experiment (2026-10-30).",
+      "review": "Retain opt-in legacy and collision recovery together, with the actual support height applied to the original Guardian geometry adapter. Existing single-Guardian modes remain available. User-requested audit fixes 1 and 2 (2026-10-30): load a runtime compatibility adapter for both legacy-only and combined arms. Reuse VLA recovery's semantic source parsing with spatial qualifiers instead of the instruction's last two words; unresolved sources stay unknown. Finish native actions and legacy postprocessing before the original Toolkit writes its single state/RGB/depth snapshot and video slice. Preserve original tool results, state numbering, and frozen replay callbacks; leave archived Guardian and RPent Toolkit source unchanged. User-authorized 2026-11-03: unify collision holding with the unchanged legacy Guardian. Share the enabled recovery instance, or observe the original pick/transport predicates without recovery when GUARDIAN_ARM is off. RGB-D remains geometry only; command-only carry confirmation is removed. Recovery switches and the separate new Agent remain unchanged.",
+      "previous_reviewed_sha256_20261103": "387d9a999bd180e3bea6f1b71821246a43a201c51650d0319aa346c64a1de629"
+    }
+  ],
+  "restored_baseline_files": [
+    {
+      "path": "pyrua_avoidance_adapter/avoidance/vendor/collision_instance_planning.py",
+      "before_sha256": "b1c15143d054109b112458b4831bbea61a391996b16ae94a7f8eb4375146e06d",
+      "after_sha256": "b1c15143d054109b112458b4831bbea61a391996b16ae94a7f8eb4375146e06d",
+      "origin": "User-authorized collision calibration and live-step-v1 implementation.",
+      "review": "Adds an optional GT SceneGeometry input and accurate GT source text while keeping OBB diagnostics advisory. Review fixes: use the measured GT tool radius in the original Encore request rather than reapplying the legacy size fallback. User-required model-only correction: expose measured world-axis tool/payload bounds at the current preserved orientation, use downward extent for scalar vertical clearance hints without 5 cm rounding, retain the enclosing-sphere diagnostic as advisory, and state the lack of whole-arm/rotating-leg certification. No waypoints are computed or repaired. User-requested 2026-10-30 Encore parity supersedes the GT-specific prompt/envelope adaptations above: restore the original imported Encore implementation byte-for-byte, including its enclosing-sphere contract and prompt.",
+      "restored_sha256": "b1c15143d054109b112458b4831bbea61a391996b16ae94a7f8eb4375146e06d",
+      "reason": "User explicitly requested original Encore OBB and prompt on 2026-10-30; exact baseline bytes restored, so this path no longer needs a change allowance."
+    }
+  ]
+}

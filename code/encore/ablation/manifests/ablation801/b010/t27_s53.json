@@ -1,0 +1,99 @@
+[
+  {
+    "id": "target_xy_offset__spa_bowl_on_wooden_cabinet__s53",
+    "cell": "spa_bowl_on_wooden_cabinet",
+    "kind": "target_xy_offset",
+    "seed": 53,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "target_slow_drift__spa_bowl_on_wooden_cabinet__s53",
+    "cell": "spa_bowl_on_wooden_cabinet",
+    "kind": "target_slow_drift",
+    "seed": 53,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "grasp_slip__spa_bowl_on_wooden_cabinet__s53",
+    "cell": "spa_bowl_on_wooden_cabinet",
+    "kind": "grasp_slip",
+    "seed": 53,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "retrieve__spa_bowl_on_wooden_cabinet__s53",
+    "cell": "spa_bowl_on_wooden_cabinet",
+    "kind": "retrieve",
+    "seed": 53,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "arm_retract__spa_bowl_on_wooden_cabinet__s53",
+    "cell": "spa_bowl_on_wooden_cabinet",
+    "kind": "arm_retract",
+    "seed": 53,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "object_bump__spa_bowl_on_wooden_cabinet__s53",
+    "cell": "spa_bowl_on_wooden_cabinet",
+    "kind": "object_bump",
+    "seed": 53,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "target_tipover__spa_bowl_on_wooden_cabinet__s53",
+    "cell": "spa_bowl_on_wooden_cabinet",
+    "kind": "target_tipover",
+    "seed": 53,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "receptacle_relocate_12__spa_bowl_on_wooden_cabinet__s53",
+    "cell": "spa_bowl_on_wooden_cabinet",
+    "kind": "receptacle_relocate_12",
+    "seed": 53,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "object_pose_change__spa_bowl_on_wooden_cabinet__s53",
+    "cell": "spa_bowl_on_wooden_cabinet",
+    "kind": "object_pose_change",
+    "seed": 53,
+    "bddl": "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+    "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1",
+    "pose": {
+      "suite": "libero_spatial",
+      "task_id": 9,
+      "asset": "akita_black_bowl",
+      "mode": "bowl_invert",
+      "moved_token": "akita_black_bowl_1"
+    }
+  }
+]

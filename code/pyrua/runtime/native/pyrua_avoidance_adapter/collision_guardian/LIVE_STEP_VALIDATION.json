@@ -1,0 +1,64 @@
+{
+  "schema": "pyrua-live-step-validation-v1",
+  "mode": "live-step-v1",
+  "status": "REVIEW_REGRESSIONS_AND_HEADLESS_PHYSICS_PASS; ONLINE_MODEL_RUN_PENDING",
+  "reviewed_at": "2026-10-29T15:43:59.262205+08:00",
+  "review_base_commit": "08f5da3",
+  "implementation_sha256": "43f97907558c65117aef04a667cbbea42791da8ec5da98369e941cc0abe4118e",
+  "review_report": "REVIEW_20261029.md",
+  "cpu_contract": {
+    "status": "PASS",
+    "tests": 175,
+    "collision_tests": 140,
+    "adapter_tests": 35,
+    "collision_evidence": "/disk/shepherd/experiments/pyrua_guardian_collision_port/review_main_20261029_v2/cpu_collision.log",
+    "scope": "Multi-model clean30, contact masks, partial invalidation, actual geometry and payload binding, fresh GMO retreat, board candidates and evidence, action hooks"
+  },
+  "baseline_audit": {
+    "status": "PASS",
+    "unreviewed_changes": [],
+    "evidence": "/disk/shepherd/experiments/pyrua_guardian_collision_port/review_main_20261029_v2/baseline_audit.log"
+  },
+  "headless_preview": {
+    "status": "PASS",
+    "gpu": 1,
+    "case": {
+      "suite": "libero_object",
+      "task": 6,
+      "seed": 51
+    },
+    "equivalence": {
+      "evidence": "/disk/shepherd/experiments/pyrua_guardian_collision_port/review_main_20261029_v2/equivalence/STEP_PREVIEW_CHECK.json",
+      "samples": 8,
+      "main_state_unchanged": true,
+      "max_eef_error_m": 0.0,
+      "max_qpos_error": 0.0,
+      "compute_s": [
+        0.03228975203819573,
+        0.030559445032849908,
+        0.030059491051360965,
+        0.03020087198819965,
+        0.03052029898390174,
+        0.029922554967924953,
+        0.030370099004358053,
+        0.030411546933464706
+      ]
+    },
+    "board_fixture": {
+      "evidence": "/disk/shepherd/experiments/pyrua_guardian_collision_port/review_main_20261029_v2/board/STEP_PREVIEW_CHECK.json",
+      "samples": 2,
+      "main_state_unchanged": true,
+      "board_fixture_contacts": [
+        25,
+        25
+      ],
+      "limitation": "Contact fixture, not an online candidate opportunity or full-task success result"
+    }
+  },
+  "remaining": [
+    "Complete clean30 data after provider quota becomes available; preserve prior failed attempts.",
+    "Fit and publish the new nominal-model-bound profiles, then compare old/new detection at absolute normalized threshold 0.7.",
+    "Run one full original online PyRUA Object task with live-step-v1 and natural GMO interruption, retreat, detour, endpoint and planner return.",
+    "Measure actual candidate opportunity, effective blocking, preview mismatch, and whole-action P50/P95 latency under online workload."
+  ]
+}

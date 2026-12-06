@@ -1,0 +1,173 @@
+{
+  "schema": "pyrua-collision-port-validation-v1",
+  "created_at": "2026-10-23T21:19:09+08:00",
+  "status": "CODE_AND_INTERFACE_VALIDATED; COLLISION_ONLY_EXPLORATORY_MODE_ENABLED",
+  "original_baseline": {
+    "files": 1036,
+    "changed": []
+  },
+  "source_files_pinned": 36,
+  "implementation": {
+    "implementation_sha256": "340acaefa53118412015c186219c4cde9cebfebd7bd96f576d93ed83415fcfbb",
+    "baseline_manifest_sha256": "3ffd2a65668a1f9f091ac83e8a9e92c382be490316471186efb19fd8ff3a01b2",
+    "horizon": 10000,
+    "backend": "pyrua-rpent"
+  },
+  "cpu_tests": {
+    "original_guardian": 21,
+    "existing_adapter": 33,
+    "new_port": 36,
+    "total": 90,
+    "passed": 90,
+    "logs": {
+      "new_port": "/disk/shepherd/experiments/pyrua_guardian_collision_port/cpu_validation/new_port_collision_only_mode_20261023.log",
+      "existing_adapter": "/disk/shepherd/experiments/pyrua_guardian_collision_port/cpu_validation/existing_adapter.log",
+      "original_guardian": "/disk/shepherd/experiments/pyrua_guardian_collision_port/cpu_validation/original_guardian.log"
+    }
+  },
+  "physics": {
+    "status": "PASS",
+    "checks": {
+      "four_view_no_physics": true,
+      "raw_gmo_samples": true,
+      "motor_2ms": true,
+      "finite_motor": true,
+      "same_run_video": true,
+      "snapshot_fingerprint": true,
+      "independent_rrt_native_model": true,
+      "strict_activation_snapshot_binding": true,
+      "frozen_replay_normal_exit": true,
+      "frozen_qpos_match": true,
+      "frozen_full_integration_match": true,
+      "source_fallback_executed": true,
+      "halfway_physical_contact": true
+    },
+    "motor_samples": 925,
+    "evidence": "/disk/shepherd/experiments/pyrua_guardian_collision_port/physics_interface_07/PHYSICS_CHECK.json",
+    "scope": "native interfaces and actual uncertified halfway contact; no official task success claim"
+  },
+  "control": {
+    "status": "PASS",
+    "native_steps": 159,
+    "final_dist_m": 0.004403620211448935,
+    "evidence": "/disk/shepherd/experiments/pyrua_guardian_collision_port/control_interface_02/CONTROL_CHECK.json",
+    "scope": "real native control; synthetic alarm + fixed proposals; no model/task-success claim"
+  },
+  "rpc": {
+    "status": "PASS",
+    "checks": {
+      "native_move_advanced": true,
+      "chunk_exactly_five_steps": true,
+      "main_vla_output_recorded": true,
+      "current_sensor_pick_failure": true,
+      "source_video_validated": true,
+      "metadata_written": true,
+      "clean_motor_trace_written": true
+    },
+    "evidence": "/disk/shepherd/experiments/pyrua_guardian_collision_port/rpc_interface_02/RPC_CHECK.json"
+  },
+  "actual_model_protocol": {
+    "status": "PASS",
+    "checks": {
+      "real_pi05_executed": true,
+      "real_sam3_responded": true
+    },
+    "pi05_steps": 10,
+    "sam3": {
+      "found": true,
+      "score": 0.61328125
+    },
+    "evidence": "/disk/shepherd/experiments/pyrua_guardian_collision_port/inference_interface_01/INFERENCE_CHECK.json",
+    "scope": "actual local inference and 10 native actions; not naturally triggered recovery or full-task success"
+  },
+  "suites": {
+    "status": "PASS",
+    "catalog_bddls_checked": 30,
+    "representative_physics": [
+      {
+        "suite": "libero_object",
+        "status": "PASS",
+        "nq": 58,
+        "nominal_sha256": "aee92ad5eaa0d1587267504d9f24e61d1ef7c259ebea4e3fa0de90e33fe52c61",
+        "top_observable": true,
+        "table_z": 0.0,
+        "scope": "native environment initialization, not task completion"
+      },
+      {
+        "suite": "libero_spatial",
+        "status": "PASS",
+        "nq": 48,
+        "nominal_sha256": "c039cf7b44939c69ab41fad648597eb6ae11484df1fd7fa057ed5d8e9b796752",
+        "top_observable": true,
+        "table_z": 0.9,
+        "scope": "native environment initialization, not task completion"
+      },
+      {
+        "suite": "libero_goal",
+        "status": "PASS",
+        "nq": 41,
+        "nominal_sha256": "c039cf7b44939c69ab41fad648597eb6ae11484df1fd7fa057ed5d8e9b796752",
+        "top_observable": true,
+        "table_z": 0.9,
+        "scope": "native environment initialization, not task completion"
+      }
+    ]
+  },
+  "formal_matrix": {
+    "planned": 90,
+    "task_seeds": [
+      51,
+      52,
+      53
+    ],
+    "disturbance_seeds": [
+      700,
+      701,
+      702
+    ],
+    "certified_ready_entries_generated": 0,
+    "formal_calibration_profiles_generated": 0,
+    "paired_episodes_executed": 0,
+    "calibration_attempt": {
+      "model": "openai-chat:deepseek-flash",
+      "physical_gpu": 1,
+      "planned_clean_episodes": 60,
+      "workers_started": 10,
+      "completed_reference_records": 4,
+      "references_without_sam3_oom": 2,
+      "references_with_sam3_oom": 2,
+      "profiles_generated": 0,
+      "status": "INTERRUPTED_RESOURCE_LIMIT",
+      "evidence": "/disk/shepherd/experiments/pyrua_guardian_collision_port/calibration_spatial_deepseek_20261023/workers/workers.json"
+    },
+    "status": "CALIBRATION_RESOURCE_BLOCKED",
+    "blockers": [
+      "GPU1_OOM_AT_10_WORKERS",
+      "40_TRAINING_AND_20_CALIBRATION_EPISODES_NOT_COLLECTED"
+    ],
+    "report": "/disk/shepherd/experiments/pyrua_guardian_collision_port/bank90_preflight_with_models/REPORT.md"
+  },
+  "temporary_borrowed_calibration": {
+    "path": "/disk/shepherd/bridge_validated_code_20261020/runtime/calibrations/spatial_goal.json",
+    "mode": "EXPLORATORY_OVERRIDE",
+    "formal_pyrua_40_20": false
+  },
+  "pending": [
+    "formal 40/20 normal-data calibration for both verified nominal models",
+    "full-task strict v3 READY generation on the frozen actual PyRUA program",
+    "actual held-object collision recovery evaluation",
+    "naturally triggered GMO-v2 to real model detour/VLA recovery",
+    "90-slot generation and bare-versus-combined paired evaluation"
+  ],
+  "resources": {
+    "physical_gpu": 1,
+    "vla_checkpoint": "/disk/shepherd/RPent/checkpoints/RLinf-Pi05-LIBERO-130-fullshot-SFT",
+    "sam3_checkpoint": "/disk/shepherd/.models/sam3/sam3.pt",
+    "robosuite141": "/disk/shepherd/experiments/pyrua_guardian_collision_port/runtime/robosuite141"
+  },
+  "credentials": {
+    "project_planner_config_available": false,
+    "secrets_written_to_snapshots": false,
+    "paid_planner_requests": 334
+  }
+}

@@ -1,0 +1,2203 @@
+{
+  "candidates": {
+    "0": {
+      "predicted_insertable": 73,
+      "cases": [
+        {
+          "id": "board_insert__goal_open_middle_drawer__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_middle_drawer__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_middle_drawer__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s51",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__obj_butter__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_butter__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_butter__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s51",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s51",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s53",
+          "insertable": false
+        }
+      ]
+    },
+    "5": {
+      "predicted_insertable": 75,
+      "cases": [
+        {
+          "id": "board_insert__goal_open_middle_drawer__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_middle_drawer__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_middle_drawer__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s51",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__obj_butter__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_butter__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_butter__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s51",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s53",
+          "insertable": false
+        }
+      ]
+    },
+    "10": {
+      "predicted_insertable": 75,
+      "cases": [
+        {
+          "id": "board_insert__goal_open_middle_drawer__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_middle_drawer__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_middle_drawer__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s51",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__obj_butter__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_butter__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_butter__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s51",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s53",
+          "insertable": false
+        }
+      ]
+    },
+    "20": {
+      "predicted_insertable": 75,
+      "cases": [
+        {
+          "id": "board_insert__goal_open_middle_drawer__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_middle_drawer__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_middle_drawer__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s51",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__obj_butter__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_butter__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_butter__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s51",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s53",
+          "insertable": false
+        }
+      ]
+    },
+    "40": {
+      "predicted_insertable": 77,
+      "cases": [
+        {
+          "id": "board_insert__goal_open_middle_drawer__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_middle_drawer__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_middle_drawer__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s51",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__obj_butter__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_butter__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_butter__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s51",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s53",
+          "insertable": false
+        }
+      ]
+    },
+    "60": {
+      "predicted_insertable": 85,
+      "cases": [
+        {
+          "id": "board_insert__goal_open_middle_drawer__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_middle_drawer__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_middle_drawer__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_open_top_drawer_put_bowl__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_push_plate_front_stove__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_plate__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_on_stove__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_bowl_top_cabinet__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_cream_cheese_in_bowl__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_on_rack__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_put_wine_top_cabinet__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__goal_turn_on_stove__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_alphabet_soup__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_bbq_sauce__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_butter__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_butter__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_butter__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_chocolate_pudding__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_cream_cheese__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_ketchup__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_milk__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_orange_juice__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__obj_salad_dressing__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__obj_tomato_sauce__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_between__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_cookie_box__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_plate__s53",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_next_to_ramekin__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_cookie_box__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_ramekin__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s52",
+          "insertable": false
+        },
+        {
+          "id": "board_insert__spa_bowl_on_stove__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_on_wooden_cabinet__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_table_center__s53",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s51",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s52",
+          "insertable": true
+        },
+        {
+          "id": "board_insert__spa_bowl_top_drawer_cabinet__s53",
+          "insertable": false
+        }
+      ]
+    }
+  },
+  "selected_lead_steps": 60,
+  "criterion": "max clean predicted insertable, tie smallest lead",
+  "clean_collision": "off",
+  "disclaimer": "clean predictions are not physical insertion or collision outcomes",
+  "bank_sha256": "89ed2a84e00c2885cfcdf6d04c0c2314282fffb30557accd2770ed0196f9b18a",
+  "clean_cases": 90,
+  "physical_gpu": 1,
+  "source": "/disk/shepherd/experiments/dimure_board_cleanfirst_20261105",
+  "training_scope": "same 90 task/seed instances; predictions, not real insertion outcomes"
+}

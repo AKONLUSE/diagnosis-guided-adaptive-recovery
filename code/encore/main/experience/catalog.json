@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "frozen": true,
+  "experiences": [
+    {
+      "id": "experience_001",
+      "relation": "on",
+      "shape_sorted_m": [
+        0.028,
+        0.043,
+        0.156
+      ],
+      "diagnostics": [
+        "PLACEMENT_UNVERIFIED"
+      ],
+      "observable_counts": {
+        "empty_closes": 0,
+        "contact_closes": 0,
+        "unreached_moves": 0,
+        "advanced_moves": 0
+      },
+      "measured_close_widths_m": [],
+      "move_residuals_m": [],
+      "lessons": [
+        "A previous agent proposed completion without an independent support/identity verifier. That proposal remains UNVERIFIED and must not be reused as a successful placement recipe."
+      ],
+      "official_outcome_included": false,
+      "absolute_coordinates_included": false
+    },
+    {
+      "id": "experience_002",
+      "relation": "in",
+      "shape_sorted_m": [
+        0.053,
+        0.054,
+        0.14
+      ],
+      "diagnostics": [
+        "PLACEMENT_UNVERIFIED"
+      ],
+      "observable_counts": {
+        "empty_closes": 0,
+        "contact_closes": 0,
+        "unreached_moves": 0,
+        "advanced_moves": 0
+      },
+      "measured_close_widths_m": [],
+      "move_residuals_m": [],
+      "lessons": [
+        "A previous agent proposed completion without an independent support/identity verifier. That proposal remains UNVERIFIED and must not be reused as a successful placement recipe."
+      ],
+      "official_outcome_included": false,
+      "absolute_coordinates_included": false
+    },
+    {
+      "id": "experience_003",
+      "relation": "on",
+      "shape_sorted_m": [
+        0.05,
+        0.1,
+        0.11
+      ],
+      "diagnostics": [
+        "CONTACT_ONLY",
+        "PLACEMENT_UNVERIFIED"
+      ],
+      "observable_counts": {
+        "empty_closes": 0,
+        "contact_closes": 1,
+        "unreached_moves": 0,
+        "advanced_moves": 5
+      },
+      "measured_close_widths_m": [
+        0.0103
+      ],
+      "move_residuals_m": [
+        0.0115,
+        0.0081,
+        0.0097,
+        0.0112,
+        0.0105
+      ],
+      "lessons": [
+        "Nonzero closure width/effort established contact only. Preserve the calibrated grasp rotation, lift briefly and confirm source follows the tool before transport.",
+        "A previous agent proposed completion without an independent support/identity verifier. That proposal remains UNVERIFIED and must not be reused as a successful placement recipe."
+      ],
+      "official_outcome_included": false,
+      "absolute_coordinates_included": false
+    },
+    {
+      "id": "experience_004",
+      "relation": "on",
+      "shape_sorted_m": [
+        0.028,
+        0.043,
+        0.156
+      ],
+      "diagnostics": [
+        "PLACEMENT_UNVERIFIED"
+      ],
+      "observable_counts": {
+        "empty_closes": 0,
+        "contact_closes": 0,
+        "unreached_moves": 0,
+        "advanced_moves": 0
+      },
+      "measured_close_widths_m": [],
+      "move_residuals_m": [],
+      "lessons": [
+        "A previous agent proposed completion without an independent support/identity verifier. That proposal remains UNVERIFIED and must not be reused as a successful placement recipe."
+      ],
+      "official_outcome_included": false,
+      "absolute_coordinates_included": false
+    },
+    {
+      "id": "experience_005",
+      "relation": "in",
+      "shape_sorted_m": [
+        0.053,
+        0.054,
+        0.14
+      ],
+      "diagnostics": [
+        "PLACEMENT_UNVERIFIED"
+      ],
+      "observable_counts": {
+        "empty_closes": 0,
+        "contact_closes": 0,
+        "unreached_moves": 0,
+        "advanced_moves": 0
+      },
+      "measured_close_widths_m": [],
+      "move_residuals_m": [],
+      "lessons": [
+        "A previous agent proposed completion without an independent support/identity verifier. That proposal remains UNVERIFIED and must not be reused as a successful placement recipe."
+      ],
+      "official_outcome_included": false,
+      "absolute_coordinates_included": false
+    },
+    {
+      "id": "experience_006",
+      "relation": "on",
+      "shape_sorted_m": [
+        0.05,
+        0.1,
+        0.11
+      ],
+      "diagnostics": [
+        "EMPTY_GRASP",
+        "REQUESTED_POSE_NOT_REACHED",
+        "PLACEMENT_UNVERIFIED"
+      ],
+      "observable_counts": {
+        "empty_closes": 3,
+        "contact_closes": 0,
+        "unreached_moves": 1,
+        "advanced_moves": 7
+      },
+      "measured_close_widths_m": [
+        0.0018,
+        0.001,
+        0.001
+      ],
+      "move_residuals_m": [
+        0.0099,
+        0.0093,
+        0.008,
+        0.0076,
+        0.0109,
+        0.0097,
+        0.2435
+      ],
+      "lessons": [
+        "Near-zero finger gap with low effort after CLOSE was an empty grasp. Reobserve the source and change the contact position using initial calibrated offset; do not repeat closure at the same point.",
+        "The achieved pose differed from the command by more than 25 mm. Use actual EEF and residual, clear obstacles and replan before descending or releasing.",
+        "A previous agent proposed completion without an independent support/identity verifier. That proposal remains UNVERIFIED and must not be reused as a successful placement recipe."
+      ],
+      "official_outcome_included": false,
+      "absolute_coordinates_included": false
+    }
+  ]
+}

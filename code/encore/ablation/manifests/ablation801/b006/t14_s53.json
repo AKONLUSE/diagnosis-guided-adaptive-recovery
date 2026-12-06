@@ -1,0 +1,99 @@
+[
+  {
+    "id": "target_xy_offset__obj_cream_cheese__s53",
+    "cell": "obj_cream_cheese",
+    "kind": "target_xy_offset",
+    "seed": 53,
+    "bddl": "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+    "language": "pick up the cream cheese and place it in the basket",
+    "target": "cream_cheese_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "target_slow_drift__obj_cream_cheese__s53",
+    "cell": "obj_cream_cheese",
+    "kind": "target_slow_drift",
+    "seed": 53,
+    "bddl": "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+    "language": "pick up the cream cheese and place it in the basket",
+    "target": "cream_cheese_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "grasp_slip__obj_cream_cheese__s53",
+    "cell": "obj_cream_cheese",
+    "kind": "grasp_slip",
+    "seed": 53,
+    "bddl": "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+    "language": "pick up the cream cheese and place it in the basket",
+    "target": "cream_cheese_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "retrieve__obj_cream_cheese__s53",
+    "cell": "obj_cream_cheese",
+    "kind": "retrieve",
+    "seed": 53,
+    "bddl": "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+    "language": "pick up the cream cheese and place it in the basket",
+    "target": "cream_cheese_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "arm_retract__obj_cream_cheese__s53",
+    "cell": "obj_cream_cheese",
+    "kind": "arm_retract",
+    "seed": 53,
+    "bddl": "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+    "language": "pick up the cream cheese and place it in the basket",
+    "target": "cream_cheese_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "object_bump__obj_cream_cheese__s53",
+    "cell": "obj_cream_cheese",
+    "kind": "object_bump",
+    "seed": 53,
+    "bddl": "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+    "language": "pick up the cream cheese and place it in the basket",
+    "target": "cream_cheese_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "target_tipover__obj_cream_cheese__s53",
+    "cell": "obj_cream_cheese",
+    "kind": "target_tipover",
+    "seed": 53,
+    "bddl": "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+    "language": "pick up the cream cheese and place it in the basket",
+    "target": "cream_cheese_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "receptacle_relocate_12__obj_cream_cheese__s53",
+    "cell": "obj_cream_cheese",
+    "kind": "receptacle_relocate_12",
+    "seed": 53,
+    "bddl": "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+    "language": "pick up the cream cheese and place it in the basket",
+    "target": "cream_cheese_1",
+    "receiver": "basket_1"
+  },
+  {
+    "id": "object_pose_change__obj_cream_cheese__s53",
+    "cell": "obj_cream_cheese",
+    "kind": "object_pose_change",
+    "seed": 53,
+    "bddl": "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+    "language": "pick up the cream cheese and place it in the basket",
+    "target": "cream_cheese_1",
+    "receiver": "basket_1",
+    "pose": {
+      "suite": "libero_object",
+      "task_id": 1,
+      "asset": "cream_cheese",
+      "mode": "flatbox_side",
+      "moved_token": "cream_cheese_1"
+    }
+  }
+]

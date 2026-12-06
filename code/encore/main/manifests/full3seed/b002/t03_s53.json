@@ -1,0 +1,119 @@
+[
+  {
+    "id": "clean__goal_put_bowl_on_plate__s53",
+    "cell": "goal_put_bowl_on_plate",
+    "kind": "clean",
+    "seed": 53,
+    "bddl": "libero_goal/put_the_bowl_on_the_plate.bddl",
+    "language": "put the bowl on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "target_xy_offset__goal_put_bowl_on_plate__s53",
+    "cell": "goal_put_bowl_on_plate",
+    "kind": "target_xy_offset",
+    "seed": 53,
+    "bddl": "libero_goal/put_the_bowl_on_the_plate.bddl",
+    "language": "put the bowl on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "target_slow_drift__goal_put_bowl_on_plate__s53",
+    "cell": "goal_put_bowl_on_plate",
+    "kind": "target_slow_drift",
+    "seed": 53,
+    "bddl": "libero_goal/put_the_bowl_on_the_plate.bddl",
+    "language": "put the bowl on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "grasp_slip__goal_put_bowl_on_plate__s53",
+    "cell": "goal_put_bowl_on_plate",
+    "kind": "grasp_slip",
+    "seed": 53,
+    "bddl": "libero_goal/put_the_bowl_on_the_plate.bddl",
+    "language": "put the bowl on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "retrieve__goal_put_bowl_on_plate__s53",
+    "cell": "goal_put_bowl_on_plate",
+    "kind": "retrieve",
+    "seed": 53,
+    "bddl": "libero_goal/put_the_bowl_on_the_plate.bddl",
+    "language": "put the bowl on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "arm_retract__goal_put_bowl_on_plate__s53",
+    "cell": "goal_put_bowl_on_plate",
+    "kind": "arm_retract",
+    "seed": 53,
+    "bddl": "libero_goal/put_the_bowl_on_the_plate.bddl",
+    "language": "put the bowl on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "object_bump__goal_put_bowl_on_plate__s53",
+    "cell": "goal_put_bowl_on_plate",
+    "kind": "object_bump",
+    "seed": 53,
+    "bddl": "libero_goal/put_the_bowl_on_the_plate.bddl",
+    "language": "put the bowl on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "target_tipover__goal_put_bowl_on_plate__s53",
+    "cell": "goal_put_bowl_on_plate",
+    "kind": "target_tipover",
+    "seed": 53,
+    "bddl": "libero_goal/put_the_bowl_on_the_plate.bddl",
+    "language": "put the bowl on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "receptacle_relocate_06__goal_put_bowl_on_plate__s53",
+    "cell": "goal_put_bowl_on_plate",
+    "kind": "receptacle_relocate_06",
+    "seed": 53,
+    "bddl": "libero_goal/put_the_bowl_on_the_plate.bddl",
+    "language": "put the bowl on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "receptacle_relocate_12__goal_put_bowl_on_plate__s53",
+    "cell": "goal_put_bowl_on_plate",
+    "kind": "receptacle_relocate_12",
+    "seed": 53,
+    "bddl": "libero_goal/put_the_bowl_on_the_plate.bddl",
+    "language": "put the bowl on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1"
+  },
+  {
+    "id": "object_pose_change__goal_put_bowl_on_plate__s53",
+    "cell": "goal_put_bowl_on_plate",
+    "kind": "object_pose_change",
+    "seed": 53,
+    "bddl": "libero_goal/put_the_bowl_on_the_plate.bddl",
+    "language": "put the bowl on the plate",
+    "target": "akita_black_bowl_1",
+    "receiver": "plate_1",
+    "pose": {
+      "suite": "libero_goal",
+      "task_id": 8,
+      "asset": "akita_black_bowl",
+      "mode": "bowl_invert",
+      "moved_token": "akita_black_bowl_1"
+    }
+  }
+]

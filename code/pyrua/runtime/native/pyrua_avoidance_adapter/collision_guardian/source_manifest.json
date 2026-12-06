@@ -1,0 +1,265 @@
+{
+  "schema": "pyrua-collision-sources-v1",
+  "files": [
+    {
+      "source": "/disk/shepherd/encore/tools/task_preserving_rrt.py",
+      "destination": "collision_guardian/vendor/encore/tools/task_preserving_rrt.py",
+      "source_sha256": "ecc7a1ca68aa3999590cee146cf32efdaa45f02edd2699402c3122ab152dc5a4",
+      "ported_sha256": "d32166b665ca216459e53fa60f4e72f067981c71f2be1ed00889b3fbfdf2a3e1",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/encore/tools/task_preserving_injection.py",
+      "destination": "collision_guardian/vendor/encore/tools/task_preserving_injection.py",
+      "source_sha256": "ff89ce1bf7c31ca02786a15baf747c7c35de7106c4aecd399ef37d9440eb335b",
+      "ported_sha256": "a757260b3213c040dc0e6d8072895651395464dce849c63cf1772ffba64c8123",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/encore/tools/collision_injection_strict.py",
+      "destination": "collision_guardian/vendor/encore/tools/collision_injection_strict.py",
+      "source_sha256": "69d21a85030b5d279e9403f495e0941f70ba9bde9ea25a94d7832b05ba7adede",
+      "ported_sha256": "845ceb055aca700c209fcfd5ccbc13b810717a4966344787dffd47350e0a15bb",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/encore/tools/floating_board_scenarios.py",
+      "destination": "collision_guardian/vendor/encore/tools/floating_board_scenarios.py",
+      "source_sha256": "fe902b5ba5c79d2a44096c9c673d5a83bcecfba5b97f2245941c5ede1326bc4d",
+      "ported_sha256": "9008d4015af4d01393a634213bb91ab212fb5644a55a8eef259d02b789b077a2",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/encore/tools/floating_board_detours.py",
+      "destination": "collision_guardian/vendor/encore/tools/floating_board_detours.py",
+      "source_sha256": "4d89c73081c6b73ba1c9122de929884285dc1b368c1c95868a35483e1987ef8a",
+      "ported_sha256": "7cdaaf8a287c5363ce269352f8ce4396fea1aca490e6d7af4e8f16c3d85da1d6",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/encore/tools/floating_board_detection.py",
+      "destination": "collision_guardian/vendor/encore/tools/floating_board_detection.py",
+      "source_sha256": "e2fc01a4f69d05ac2a7d1e3cac222939312996bdd0da05b02960c068993cfe5b",
+      "ported_sha256": "d2bbf0887d8268afbf5c2d8f1468aae84e9fda95c672abdc5d9e3c8e66c4f1d0",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/encore/tools/collision_scenarios.py",
+      "destination": "collision_guardian/vendor/encore/tools/collision_scenarios.py",
+      "source_sha256": "8b5b429506b765f713dc81f6bca89ff6777d9ba21c632342b59bd9dce06436aa",
+      "ported_sha256": "e808dd56295637e256147a2d1c6d77d6c67ad0293540c8786312726ba8c1be0b",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/encore/tools/collision_video_quality.py",
+      "destination": "collision_guardian/vendor/encore/tools/collision_video_quality.py",
+      "source_sha256": "e93d9dc8a0ca3408f74ab2240e2e3ad406bfd38e74f676817b92d7ecae1912f0",
+      "ported_sha256": "e93d9dc8a0ca3408f74ab2240e2e3ad406bfd38e74f676817b92d7ecae1912f0",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/encore/tools/injection_rrt.py",
+      "destination": "collision_guardian/vendor/encore/tools/injection_rrt.py",
+      "source_sha256": "203b3080277662d881c97c0dac9ec953488798d2061d4641d11b75a492bdaaad",
+      "ported_sha256": "203b3080277662d881c97c0dac9ec953488798d2061d4641d11b75a492bdaaad",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/encore/tools/injection_goal_access.py",
+      "destination": "collision_guardian/vendor/encore/tools/injection_goal_access.py",
+      "source_sha256": "913b859d1117bc1a97ea7e46badde63f24b98d5d9ca97d3d32728f19daa44355",
+      "ported_sha256": "00165e1a0a1b94912c62cff5d4c89e11e7e27b34e7c9590e5fab03c168ee58fd",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/encore/tools/injection_constraint_opt.py",
+      "destination": "collision_guardian/vendor/encore/tools/injection_constraint_opt.py",
+      "source_sha256": "b31f776167ca7573b0bce2ffac2aa242a64a1151bfcdbbfd5775e6c1aed957a0",
+      "ported_sha256": "b31f776167ca7573b0bce2ffac2aa242a64a1151bfcdbbfd5775e6c1aed957a0",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/encore/tools/injection_rrt_witness_strategies.py",
+      "destination": "collision_guardian/vendor/encore/tools/injection_rrt_witness_strategies.py",
+      "source_sha256": "80ab83fbc2e3f05f007043457212e63b7d4c4657e55fb4d325fc65521e26d2dc",
+      "ported_sha256": "80ab83fbc2e3f05f007043457212e63b7d4c4657e55fb4d325fc65521e26d2dc",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/encore/tools/private_sim_state.py",
+      "destination": "collision_guardian/vendor/encore/tools/private_sim_state.py",
+      "source_sha256": "e32488dfc11686dc556720820bbab96cce76ee1d9fbb577ce47984e0f586e246",
+      "ported_sha256": "e32488dfc11686dc556720820bbab96cce76ee1d9fbb577ce47984e0f586e246",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/encore/tools/guardian_gmo_audit.py",
+      "destination": "collision_guardian/vendor/encore/tools/guardian_gmo_audit.py",
+      "source_sha256": "fffd76c3081e7411987875be15c57d6b61b52362dcb9b004b38301424e5d2bd2",
+      "ported_sha256": "5be000dd9dce588247340fe46545681883304dc6966ac7158bacdbd867f85323",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/encore/tools/output_paths.py",
+      "destination": "collision_guardian/vendor/encore/tools/output_paths.py",
+      "source_sha256": "5d7f01cc4818e94b16f099f8a50845a23d6493b6d24a7131f51c9a63a864c442",
+      "ported_sha256": "5d7f01cc4818e94b16f099f8a50845a23d6493b6d24a7131f51c9a63a864c442",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/encore/tools/transport_jam.py",
+      "destination": "collision_guardian/vendor/encore/tools/transport_jam.py",
+      "source_sha256": "37d1d2f13cce8a1bce4a2920a285312e5f508e63dee874cfb34b84de2837a039",
+      "ported_sha256": "58fbfbb5d8b3b4de31008f8bd02397360d3e7245dac46ec8359e548afec6d1aa",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/__init__.py",
+      "destination": "collision_guardian/vendor/bridge/__init__.py",
+      "source_sha256": "a9ca0ef3496ba3c9465d1b713328ef68707db76f90be78b09b5fbb97c04ad996",
+      "ported_sha256": "a9ca0ef3496ba3c9465d1b713328ef68707db76f90be78b09b5fbb97c04ad996",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/collision_geometry.py",
+      "destination": "collision_guardian/vendor/bridge/collision_geometry.py",
+      "source_sha256": "0db25e042f8149a96db4a6ac26eb0473ac622e5814347e87317ef8b117566715",
+      "ported_sha256": "d2c73397ea3c954c59d195b73125775753499a03c62c065eb9f70be82bb83469",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/collision_instance_planning.py",
+      "destination": "collision_guardian/vendor/bridge/collision_instance_planning.py",
+      "source_sha256": "b1c15143d054109b112458b4831bbea61a391996b16ae94a7f8eb4375146e06d",
+      "ported_sha256": "b1c15143d054109b112458b4831bbea61a391996b16ae94a7f8eb4375146e06d",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/collision_runtime.py",
+      "destination": "collision_guardian/vendor/bridge/collision_runtime.py",
+      "source_sha256": "7801d8de4a9351561e6773a87e8239a407d22d046874c504c2cab29a22bce10a",
+      "ported_sha256": "50aeb47b42fbfc501fbba1b7230daced3a765f9a01322179a4feb47762dfac1c",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/collision_scene_3d.py",
+      "destination": "collision_guardian/vendor/bridge/collision_scene_3d.py",
+      "source_sha256": "bd1be0f8d2812f30361cfc607031b487adbe01802b11d15a318dac3014388121",
+      "ported_sha256": "bd1be0f8d2812f30361cfc607031b487adbe01802b11d15a318dac3014388121",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/collision_sensor_rig.py",
+      "destination": "collision_guardian/vendor/bridge/collision_sensor_rig.py",
+      "source_sha256": "3966fc74d4023fcbccf2703694aa26c174fb88ece7e2a8c23adf30fdbab7c181",
+      "ported_sha256": "a5405de367646739bdfbbf58311e72e1ce4b2ddf6579232508029f9231162cfe",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/collision_three_mode.py",
+      "destination": "collision_guardian/vendor/bridge/collision_three_mode.py",
+      "source_sha256": "e9d763b75234008506f333424d9637eedb2b4b8b91e461a6f6b7c2a2391dd0ea",
+      "ported_sha256": "e9d763b75234008506f333424d9637eedb2b4b8b91e461a6f6b7c2a2391dd0ea",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/collision_vlm_worker.py",
+      "destination": "collision_guardian/vendor/bridge/collision_vlm_worker.py",
+      "source_sha256": "8cbc46ed064cdf93bbb485d794c1d7015c8a579729d7857d733219dc7a239387",
+      "ported_sha256": "05f689665e2559bba0370286cbf76c068d7d5c219045fb04938af23f81d6f26e",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/guardian_gmo.py",
+      "destination": "collision_guardian/vendor/bridge/guardian_gmo.py",
+      "source_sha256": "a6128ffb2b608214546a6549370f741cc8c1b5449c88afd1b009ca8623b95066",
+      "ported_sha256": "a6128ffb2b608214546a6549370f741cc8c1b5449c88afd1b009ca8623b95066",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/guardian_gmo_factory.py",
+      "destination": "collision_guardian/vendor/bridge/guardian_gmo_factory.py",
+      "source_sha256": "93f9c929c2cf336ffc17d696c786a3d62d1fa68a4bed62e9afb6613a83674267",
+      "ported_sha256": "93f9c929c2cf336ffc17d696c786a3d62d1fa68a4bed62e9afb6613a83674267",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/guardian_gmo_signals.py",
+      "destination": "collision_guardian/vendor/bridge/guardian_gmo_signals.py",
+      "source_sha256": "d95aebd057925aaec1c8b93482cc434a4ed8027933292fe20169bcc89e027481",
+      "ported_sha256": "d95aebd057925aaec1c8b93482cc434a4ed8027933292fe20169bcc89e027481",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/guardian_gmo_stream.py",
+      "destination": "collision_guardian/vendor/bridge/guardian_gmo_stream.py",
+      "source_sha256": "026aefa61931dba9c4161c293419ead4847236a28f90450ff995690b02d730c0",
+      "ported_sha256": "026aefa61931dba9c4161c293419ead4847236a28f90450ff995690b02d730c0",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/guardian_gmo_v2.py",
+      "destination": "collision_guardian/vendor/bridge/guardian_gmo_v2.py",
+      "source_sha256": "0057b38fc0127910c8ab49c13779bddce8131f3fd665f398b2e790a555cc3057",
+      "ported_sha256": "0057b38fc0127910c8ab49c13779bddce8131f3fd665f398b2e790a555cc3057",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/encore/configs/injection_rrt_v3.json",
+      "destination": "collision_guardian/vendor/encore/configs/injection_rrt_v3.json",
+      "source_sha256": "afc18164782a3a47ebd46ccaa0bd58b5cc57d5890e164ad660d8a59270da213a",
+      "ported_sha256": "afc18164782a3a47ebd46ccaa0bd58b5cc57d5890e164ad660d8a59270da213a",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/configs/collision_geometry_v2.json",
+      "destination": "collision_guardian/vendor/bridge/configs/collision_geometry_v2.json",
+      "source_sha256": "331460a6e230948f2bc39c30c68629d627afb5690e20c94537e07e2d27434285",
+      "ported_sha256": "331460a6e230948f2bc39c30c68629d627afb5690e20c94537e07e2d27434285",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/configs/guardian_collision_deepseek.yaml",
+      "destination": "collision_guardian/vendor/bridge/configs/guardian_collision_deepseek.yaml",
+      "source_sha256": "53555a025cee8fd696d03eddcb07b06e7541879bec9a0b2bcbfe1b573cb6a13f",
+      "ported_sha256": "53555a025cee8fd696d03eddcb07b06e7541879bec9a0b2bcbfe1b573cb6a13f",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/configs/guardian_graspvla_geometry.json",
+      "destination": "collision_guardian/vendor/bridge/configs/guardian_graspvla_geometry.json",
+      "source_sha256": "b826b78f560ccc76f30287fee70f11bfb9e6c074e3a6ae0b8e4d2c90e2c8235a",
+      "ported_sha256": "b826b78f560ccc76f30287fee70f11bfb9e6c074e3a6ae0b8e4d2c90e2c8235a",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/bridge_collision.py",
+      "destination": "collision_guardian/vendor/bridge_collision.py",
+      "source_sha256": "afacf1a1ae864d439f8acb97f932a81a24ca5a1492efd5d6d45a05d52a05ebd0",
+      "ported_sha256": "b5b0477da527964f19f54075b7a47fb8715472b663badf7c5e15f1114a907a15",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/runtime/bridge_halfway.py",
+      "destination": "collision_guardian/vendor/bridge_halfway.py",
+      "source_sha256": "7f22cca91c4bbe75adcc93fe96abf944bae7f05b2762fca3f9b4e9d8be9559a5",
+      "ported_sha256": "e408ab16d5d85377c643eaeb421712cd1121786e3972ccaf0479bd8a1f6dc96c",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    },
+    {
+      "source": "/disk/shepherd/bridge_validated_code_20261020/tools/generate_bridge_halfway.py",
+      "destination": "collision_guardian/vendor/halfway_generation.py",
+      "source_sha256": "d153650e9260249181b633e1e34da39867ecb057e9d626b6666d3ea56d7a2d27",
+      "ported_sha256": "1fcda77bb6ac6658f2bd29cae725bf252f5d1aa6103be0cc020daa3637701ea3",
+      "adaptation": "package/resource imports and PyRUA environment/control ABI; generation/recovery rules retained"
+    }
+  ],
+  "source_changes_after_pin": [
+    "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/__init__.py",
+    "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/collision_runtime.py",
+    "/disk/shepherd/bridge_validated_code_20261020/runtime/vendor/collision_vlm_worker.py",
+    "/disk/shepherd/bridge_validated_code_20261020/runtime/bridge_halfway.py",
+    "/disk/shepherd/bridge_validated_code_20261020/tools/generate_bridge_halfway.py"
+  ],
+  "notes": "Source working trees may be edited by other work. Runtime uses only the pinned copies in this package."
+}

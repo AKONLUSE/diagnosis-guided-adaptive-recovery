@@ -1,0 +1,225 @@
+{
+  "zip_sha256": "1e9ad1edbadbebad34141ce4faa6e9d509defa3352ac96be5b1b1c89418d93c9",
+  "files": [
+    {
+      "source": "system/encore_agent.py",
+      "destination": "runtime/recovery_agent/encore_agent.py",
+      "source_sha256": "9a6bbfe22bf47aaeb2cc08476fb0ee459aef4a442460b4262326d16fd5f8a10f",
+      "current_sha256": "2bfc41679ba3a9a3a2accf1b334f547fcb585eb323035be7abea365c098b8fca"
+    },
+    {
+      "source": "system/attachment_state.py",
+      "destination": "runtime/recovery_agent/attachment_state.py",
+      "source_sha256": "d2e36efbfae5aa610abf7a03660d03080ca6d7265affc0a59f7c246cdda39874",
+      "current_sha256": "d2e36efbfae5aa610abf7a03660d03080ca6d7265affc0a59f7c246cdda39874"
+    },
+    {
+      "source": "system/execution_supervisor.py",
+      "destination": "runtime/recovery_agent/execution_supervisor.py",
+      "source_sha256": "0ff8703dc49158602b4fc3c8967b9213d2128207a0b8762311a7ad99391f8b68",
+      "current_sha256": "0ff8703dc49158602b4fc3c8967b9213d2128207a0b8762311a7ad99391f8b68"
+    },
+    {
+      "source": "system/plan_state.py",
+      "destination": "runtime/recovery_agent/plan_state.py",
+      "source_sha256": "a3fa15aa44a7e2e3e017214c98808af17104105ee15d488c5c1c961dd4008b36",
+      "current_sha256": "a3fa15aa44a7e2e3e017214c98808af17104105ee15d488c5c1c961dd4008b36"
+    },
+    {
+      "source": "system/skill_runtime.py",
+      "destination": "runtime/recovery_agent/skill_runtime.py",
+      "source_sha256": "c7a71ce3d541d195fb0b982b9e6e9989aa168afe7fe8bdaa1c7aec8b74e4d667",
+      "current_sha256": "ad065345c3689e0789fe4026630821283a77314617a297c4a94fef64d02b01c8"
+    },
+    {
+      "source": "system/evidence_verifier.py",
+      "destination": "runtime/recovery_agent/evidence_verifier.py",
+      "source_sha256": "1ef98b602b978847ea45c94937c4b73a84c80006ac59632279dd14621bcbb54a",
+      "current_sha256": "1ef98b602b978847ea45c94937c4b73a84c80006ac59632279dd14621bcbb54a"
+    },
+    {
+      "source": "system/episodic_memory.py",
+      "destination": "runtime/recovery_agent/episodic_memory.py",
+      "source_sha256": "87874810caf96bb64c0a641a09510856804afc4b6b936ddf36cf0605ad998148",
+      "current_sha256": "87874810caf96bb64c0a641a09510856804afc4b6b936ddf36cf0605ad998148"
+    },
+    {
+      "source": "system/grasp_geometry.py",
+      "destination": "runtime/recovery_agent/grasp_geometry.py",
+      "source_sha256": "d5ae440f4c69d9d41a66626b16e035713abca826360b2d2420720f956182248f",
+      "current_sha256": "d5ae440f4c69d9d41a66626b16e035713abca826360b2d2420720f956182248f"
+    },
+    {
+      "source": "system/sensor_frontend.py",
+      "destination": "runtime/recovery_agent/sensor_frontend.py",
+      "source_sha256": "ab7920d836c49bb914cd8f0baa2c97752c45bd0605a51de0f00d5d8c643f4952",
+      "current_sha256": "ab7920d836c49bb914cd8f0baa2c97752c45bd0605a51de0f00d5d8c643f4952"
+    },
+    {
+      "source": "system/diagnosis.py",
+      "destination": "runtime/recovery_agent/diagnosis.py",
+      "source_sha256": "eb4816b134eb577ade2fe14966258f38235eb4c1900edcfa5f61a855b0b8729c",
+      "current_sha256": "eb4816b134eb577ade2fe14966258f38235eb4c1900edcfa5f61a855b0b8729c"
+    },
+    {
+      "source": "system/target_matching.py",
+      "destination": "runtime/recovery_agent/target_matching.py",
+      "source_sha256": "c9a17a352ea8b5ce0c47c6a482226681eadd3f26f3c9534bdf0cffea4eb3227e",
+      "current_sha256": "c9a17a352ea8b5ce0c47c6a482226681eadd3f26f3c9534bdf0cffea4eb3227e"
+    },
+    {
+      "source": "system/recovery_handoff.py",
+      "destination": "runtime/recovery_agent/recovery_handoff.py",
+      "source_sha256": "b227e5362a7f7ce743d62f024acd04a3228609ed7fd90773e4dced10f152e60b",
+      "current_sha256": "66e0e76cdc0ec0e7ea73feed1125c48b478dd0874765378c741d6910e91e8d60"
+    },
+    {
+      "source": "runtime/checked_motion.py",
+      "destination": "runtime/recovery_agent/checked_motion.py",
+      "source_sha256": "a62aa24e157bc90549341b20960a0055740d3038a0b01d8aed33e329577ec660",
+      "current_sha256": "506218a95769a6ecc81b92f0a597bdbb2ff1cb310c05dd0f4c7c71f628a36685"
+    },
+    {
+      "source": "runtime/agent_rpc.py",
+      "destination": "runtime/recovery_agent/agent_rpc.py",
+      "source_sha256": "5f46341ae263179d8af48629b1c5bcd36c0087ca9a08e732b81b94d2a3631f94",
+      "current_sha256": "446c3dfbf6ced4f43c6729ccada523ff40a272ff7b1554d7cbf501152d1ed4a9"
+    },
+    {
+      "source": "runtime/agent_perception.py",
+      "destination": "runtime/recovery_agent/agent_perception.py",
+      "source_sha256": "b626f0fa5fde88607c77147b5d938aaa54c8d29ee933018a5ca035a526e69d52",
+      "current_sha256": "9a434815d113e5c047d30dbb0d9c83a95870d4a94e2471fe572e6cf8baa639d4"
+    },
+    {
+      "source": "agent_contract.py",
+      "destination": "runtime/recovery_agent/agent_contract.py",
+      "source_sha256": "e2e50aa3384eb7d43b598940e5de9945aaed03fb2ee084cdaeea4cd122d5060d",
+      "current_sha256": "c72132b475d619248e8527b3d1ce416ad2ba4cd6bda63f25a627a398388fc8c0"
+    },
+    {
+      "source": "experience/catalog.json",
+      "destination": "runtime/recovery_agent/experience/catalog.json",
+      "source_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39",
+      "current_sha256": "fd1ed88321d7f986453287fbcf862728162d5acd8bd380ba53d5fd0dfb288d39"
+    },
+    {
+      "source": "experience/PROVENANCE.json",
+      "destination": "runtime/recovery_agent/experience/PROVENANCE.json",
+      "source_sha256": "eb423fa78739065b5c16ed0cf955df931539563e6de17c02dcfc89f1a07e25be",
+      "current_sha256": "eb423fa78739065b5c16ed0cf955df931539563e6de17c02dcfc89f1a07e25be"
+    }
+  ],
+  "test_sources": [
+    {
+      "source": "scripts/audit_agent.py",
+      "destination": "tests/agent_source/source_audit_agent.py",
+      "source_sha256": "385bf0131617069017faeb90e5d1da27856d415bf92aed70c997439d4bb79829",
+      "current_sha256": "385bf0131617069017faeb90e5d1da27856d415bf92aed70c997439d4bb79829"
+    },
+    {
+      "source": "system/recovery_budget.py",
+      "destination": "tests/agent_source/source_budget.py",
+      "source_sha256": "98a98add49e4e50ed1b6581af824381af529a2dfc4220c5cb15c754e811a5d78",
+      "current_sha256": "ebf1cfd9b8352f9ecce30ac5a17119306cf93cc06aa8504ec79c5801bb888281"
+    },
+    {
+      "source": "budget_config.py",
+      "destination": "tests/agent_source/source_budget_config.py",
+      "source_sha256": "2a9c242d5038edf416dc9f1edacf8223db8dc480671fca034194526cd0547cff",
+      "current_sha256": "2a9c242d5038edf416dc9f1edacf8223db8dc480671fca034194526cd0547cff"
+    },
+    {
+      "source": "tests/test_agent.py",
+      "destination": "tests/agent_source/test_agent.py",
+      "source_sha256": "f6ea39ba339433fbbe6e528c82cacb3d19000623c8fe2340b7aaefc5bc30552b",
+      "current_sha256": "cf65b75cab4f215ef520b5b08fa20bf11a19c62f7dd1c1bf7bd961016f12592c"
+    },
+    {
+      "source": "tests/test_audit_log.py",
+      "destination": "tests/agent_source/test_audit_log.py",
+      "source_sha256": "cbaa43181809b9b59f554319acb5b801e7f9f9b6ff69625e95f1484ecd1108f9",
+      "current_sha256": "97a4b60fcf56cacf83b3733bd2f2c100620aa57481e1b422bdb0655698ef30fb"
+    },
+    {
+      "source": "tests/test_closed_loop.py",
+      "destination": "tests/agent_source/test_closed_loop.py",
+      "source_sha256": "f74d78437392a2a69437000f831a25feebfc2960541c55bc6b79214465f95556",
+      "current_sha256": "662dc16a2714a3ef00711632850bf1bf8e72bf021d3ec2937c795226f2ce15a7"
+    },
+    {
+      "source": "tests/test_completion_flow.py",
+      "destination": "tests/agent_source/test_completion_flow.py",
+      "source_sha256": "5e68131207967a5cbb1e91eca85b291a8d40e005f373825828ed818c4d2ce1c3",
+      "current_sha256": "904a3bf676553ee9292c984fbf373779e11efc1c21a35d657f1a0927d38f8302"
+    },
+    {
+      "source": "tests/test_evidence_memory.py",
+      "destination": "tests/agent_source/test_evidence_memory.py",
+      "source_sha256": "05cd859e2aa00782b29e34466d674bfeaaa78c3b8459bacb161738afe35bacef",
+      "current_sha256": "c27f36e3b04fd11387e5f297d5cbe2b7e3ae98f477c733248b7bbd84e08d7535"
+    },
+    {
+      "source": "tests/test_interface_regressions.py",
+      "destination": "tests/agent_source/test_interface_regressions.py",
+      "source_sha256": "b4c9e6b40a74ccf67d4b2973db888fe17c7774aae1c501f266dbc770a3504212",
+      "current_sha256": "949c67b1f0bdd3ae46554e45c8cf2fd4d33b76ef9bc1e080c1e5b313fc4e7d0b"
+    },
+    {
+      "source": "test_numpy_feedback.py",
+      "destination": "tests/agent_source/test_numpy_feedback.py",
+      "source_sha256": "9699252409e3711f97798beedda288d0a8b0ea147e7d8bf6deeb17128b38e952",
+      "current_sha256": "8a4d52a39a2d46fcd5c523c53dce85490e2a8ea955445da036dcaa1da220473b"
+    },
+    {
+      "source": "test_recovery_handoff.py",
+      "destination": "tests/agent_source/test_recovery_handoff.py",
+      "source_sha256": "5945aee07aab1a2fa8f7b35ae9ce7fada2972c9c0a7ff0cbfd8e9cbbceb80b8f",
+      "current_sha256": "173023a22dfdafdf28521fa6402991dd589ffef9b6f17c5a0fd1e86d7d9aefa1"
+    },
+    {
+      "source": "tests/test_skill_runtime.py",
+      "destination": "tests/agent_source/test_skill_runtime.py",
+      "source_sha256": "c1574448a06d0ff3f6852d0adcd6f03de9e0f5b090b25ce8427f93c4a1c3fe3c",
+      "current_sha256": "f7ed032dac3a07555203a49121d6b4ccc694977ce0ed6258c890af05909cc62c"
+    }
+  ],
+  "adapter_files": {
+    "runtime/recovery_agent/__init__.py": "7da7619dac3a235126a5f193939bd2d884173c92c6cb5df9f267940cf7fa0144",
+    "runtime/recovery_agent/budget.py": "715a16417b2bb0dfdea7a77441c13002fa1edd6d6773681b79a05f2e9a91e7e7",
+    "runtime/recovery_agent/client.py": "7c82a7ab45fda68196bc9c021c7eb9d0448ac44b30d9bfc8409de5b214a59f32",
+    "runtime/recovery_agent/configuration.py": "9c7b9fc94e3f0cb03eaf0e8217ed77135a8fc3a01c64ad982416f1eee6617a6a",
+    "runtime/recovery_agent/errors.py": "bba734a73918efbe52fdc09fecec20df9054966bf2ae1b4ca0f9c79f1eba194e",
+    "runtime/recovery_agent/model_roles.py": "9a08acca060e34456db04b231aa4065a661e379778d666cf9130636d2d5f85a0",
+    "runtime/recovery_agent/preflight.py": "6a79c14cbe0653ce9bb57387f09fe740ff0553629d85c8c6ada13c8830c2cb6f",
+    "runtime/recovery_agent/server.py": "7a3f26f8ed11a3c694fe62eb7b377d0099ec1efc531f3760e23c47e5c3dc31df",
+    "guardian_shim.py": "201569fec2f266773d9566b816d52ace65bf4aba4e0f38afe7e230a9809e8194",
+    "system/guardian.py": "97d303860b57b9f6caa5872f5ecdba153e1f287eeb39197698770fbba2d04c6f",
+    "runtime/fair_run.py": "ccdac85c4da2f9e4511aede2f5c45abf920b1082b95643f91942f613c2904abf",
+    "runtime/bridge_collision.py": "389dff3f1f2f71ed3d580ddbf38a56356fc89dcbbc0f2283f83d69dda4cb5380",
+    "runtime/vendor/collision_runtime.py": "2bf14c3f081632e6832b5ec79df5bc1961f1f28e6695b2641f9bae6f18078c89",
+    "run_suite.py": "b87f0f50719b29b204cde6b813e34262f2b305e9f0e47fdf1163d5c814a242a6",
+    "runtime/recovery_agent/http_requests.py": "e3c01db28ebb46e9dfc1d7b5457fe17d414e35de4015e9c338b66ace3e6cb7df",
+    "runtime/recovery_agent/glm_transport.py": "794cef2537fd88ff44b88803b123721a9bff4c71d9f6a0d378e2f211ae247844",
+    "runtime/recovery_agent/glm_peers.py": "b660c1b2ef02dd2904a01f421f6a57907c0b16d8d723f615c80fd382d72310b2",
+    "runtime/recovery_agent/deepseek_transport.py": "7943713e9cf6880c16ee5f14dc95d1d3538a94a56458e51a10dec84ebf0d9f98"
+  },
+  "transport_origin": {
+    "historical_commit": "8ec0971b89c720d7e478ad1b0c8474204e9d7fed",
+    "files": [
+      {
+        "source": "/disk/shepherd/pyrua-collision-bridge/runtime/native/pyrua_avoidance_adapter/collision_guardian/glm_transport.py",
+        "destination": "runtime/recovery_agent/glm_transport.py",
+        "source_sha256": "fe62f054e0a85d69163dd58f07c4b88e43e14d0a796c5337bd31a1ea9d556fc7",
+        "current_sha256": "794cef2537fd88ff44b88803b123721a9bff4c71d9f6a0d378e2f211ae247844"
+      },
+      {
+        "source": "/disk/shepherd/pyrua-collision-bridge/runtime/native/pyrua_avoidance_adapter/collision_guardian/glm_peers.py",
+        "destination": "runtime/recovery_agent/glm_peers.py",
+        "source_sha256": "b660c1b2ef02dd2904a01f421f6a57907c0b16d8d723f615c80fd382d72310b2",
+        "current_sha256": "b660c1b2ef02dd2904a01f421f6a57907c0b16d8d723f615c80fd382d72310b2"
+      }
+    ]
+  },
+  "online_board_extension": "docs/ONLINE_BOARD_PORT.json"
+}
