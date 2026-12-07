@@ -3,11 +3,11 @@
 </h1>
 
 <p align="center">
+  <a href="https://akonluse.github.io/diagnosis-guided-adaptive-recovery-website/"><strong>Project website</strong></a> ·
   <a href="docs/paper.pdf"><strong>Paper</strong></a> ·
   <a href="#real-robot-demonstrations"><strong>Real-robot demos</strong></a> ·
   <a href="#method"><strong>Method</strong></a> ·
-  <a href="#research-code"><strong>Research code</strong></a> ·
-  <a href="#project-website"><strong>Website files</strong></a>
+  <a href="#research-code"><strong>Research code</strong></a>
 </p>
 
 <p align="center">
@@ -74,4 +74,4 @@ python code/libero-disturb/check.py
 
 ## Project website
 
-The [website files](docs/) contain the interactive demo gallery and method figure. Open [docs/index.html](docs/index.html) from a local checkout to use the gallery.
+The [project website](https://akonluse.github.io/diagnosis-guided-adaptive-recovery-website/) presents the interactive demo gallery and method figure. For a local preview, open [docs/index.html](docs/index.html) from a repository checkout.
