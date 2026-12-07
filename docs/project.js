@@ -1,9 +1,8 @@
-const repository = repositoryForPage();
+const researchRepository = document.documentElement.dataset.researchRepository;
 
-if (repository) {
-  document.querySelectorAll("[data-repo-link]").forEach((link) => {
-    link.href = repository;
-  });
+if (researchRepository && location.hostname.endsWith(".github.io")) {
+  const repository = "https://github.com/" + researchRepository;
+  document.querySelector("[data-repository-access]").hidden = false;
   document.querySelectorAll("[data-hosted-source]").forEach((link) => {
     link.href = repository + "/tree/main/code/" + link.dataset.hostedSource;
   });
@@ -11,15 +10,6 @@ if (repository) {
 
 if (window.recoveryDemos && document.getElementById("demo-video")) {
   initializeDemos(window.recoveryDemos);
-}
-
-function repositoryForPage() {
-  const name = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i);
-  const folder = location.pathname.split("/").filter(Boolean)[0];
-  if (name && folder && !folder.includes(".")) {
-    return "https://github.com/" + name[1] + "/" + encodeURIComponent(folder);
-  }
-  return null;
 }
 
 function initializeDemos(demos) {
