@@ -2,7 +2,6 @@ const researchRepository = document.documentElement.dataset.researchRepository;
 
 if (researchRepository && location.hostname.endsWith(".github.io")) {
   const repository = "https://github.com/" + researchRepository;
-  document.querySelector("[data-repository-access]").hidden = false;
   document.querySelectorAll("[data-hosted-source]").forEach((link) => {
     link.href = repository + "/tree/main/code/" + link.dataset.hostedSource;
   });
